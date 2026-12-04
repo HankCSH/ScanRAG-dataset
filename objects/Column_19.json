@@ -1,0 +1,18 @@
+{
+  "id": "Column_19",
+  "class": "Column",
+  "name": "弧形元素科林斯式圓柱",
+  "size": "高3250",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_19.ply",
+  "obj": "obj/Column_19/Column_19.obj",
+  "semantics": "semantics/Column_19.json",
+  "gt_matches": [
+    "Column_18"
+  ],
+  "match_group": "Column_G8",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_19"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Table_18",
+  "class": "Table",
+  "name": "Johanson Design T-bone 140x70x72cm",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_18.ply",
+  "obj": "obj/Table_18/Table_18.obj",
+  "semantics": "semantics/Table_18.json",
+  "gt_matches": [
+    "Table_19"
+  ],
+  "match_group": "Table_G9",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_18"
+  }
+}

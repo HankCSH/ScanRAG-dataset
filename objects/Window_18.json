@@ -1,0 +1,19 @@
+{
+  "id": "Window_18",
+  "class": "Window",
+  "name": "Windows_S9000_GEALAN_Turn&Tilt_Window_Sublight_Fixed_Window",
+  "size": "",
+  "source_library": "NBS",
+  "pcd": "pcd/Window_18.ply",
+  "obj": "obj/Window_18/Window_18.obj",
+  "semantics": "semantics/Window_18.json",
+  "gt_matches": [
+    "Window_11",
+    "Window_12"
+  ],
+  "match_group": "Window_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_18"
+  }
+}

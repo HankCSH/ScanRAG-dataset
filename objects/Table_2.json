@@ -1,0 +1,19 @@
+{
+  "id": "Table_2",
+  "class": "Table",
+  "name": "Furn Living-CB Era Table Coffee Glass",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_2.ply",
+  "obj": "obj/Table_2/Table_2.obj",
+  "semantics": "semantics/Table_2.json",
+  "gt_matches": [
+    "Table_0",
+    "Table_1"
+  ],
+  "match_group": "Table_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_2"
+  }
+}

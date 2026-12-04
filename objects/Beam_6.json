@@ -1,0 +1,18 @@
+{
+  "id": "Beam_6",
+  "class": "Beam",
+  "name": "I-鋼結構梁 角度",
+  "size": "L6x6x0.5",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_6.ply",
+  "obj": "obj/Beam_6/Beam_6.obj",
+  "semantics": "semantics/Beam_6.json",
+  "gt_matches": [
+    "Beam_5"
+  ],
+  "match_group": "Beam_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_6"
+  }
+}

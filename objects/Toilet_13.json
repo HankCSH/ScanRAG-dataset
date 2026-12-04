@@ -1,0 +1,20 @@
+{
+  "id": "Toilet_13",
+  "class": "Toilet",
+  "name": "Toto Toilet Drake CST744SL",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_13.ply",
+  "obj": "obj/Toilet_13/Toilet_13.obj",
+  "semantics": "semantics/Toilet_13.json",
+  "gt_matches": [
+    "Toilet_12",
+    "Toilet_14",
+    "Toilet_15"
+  ],
+  "match_group": "Toilet_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_13"
+  }
+}

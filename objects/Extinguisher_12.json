@@ -1,0 +1,16 @@
+{
+  "id": "Extinguisher_12",
+  "class": "Extinguisher",
+  "name": "Fire-Products_Protection_Cea-Estintori_PS100",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_12.ply",
+  "obj": "https://www.bimobject.com/en/cea-estintori/product/PS100",
+  "semantics": "https://www.bimobject.com/en/cea-estintori/product/PS100",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_12"
+  }
+}

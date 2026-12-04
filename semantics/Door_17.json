@@ -1,0 +1,4711 @@
+{
+  "object_id": "Door_17",
+  "category": "Door",
+  "category_folder": "2_Door",
+  "source_file": "Door_editor.vwx",
+  "style": "",
+  "summary": {
+    "Assembly Code": "C1020300",
+    "Cost": "0",
+    "Description": "ModelReference",
+    "Manufacturer": "info@dortek.com",
+    "Model": "F60-0D-SA",
+    "Type Comments": "n/a",
+    "URL": "www.dortek.com",
+    "WarrantyStartDate": "1900-12-31T23:59:59",
+    "WarrantyGuarantorParts": "sales@dortek.com",
+    "WarrantyGuarantorLabor": "sales@dortek.com",
+    "WarrantyDurationUnit": "month",
+    "WarrantyDurationParts": "12",
+    "WarrantyDurationLabor": "12",
+    "WarrantyDescription": "12 Months Labor and Parts Warranty",
+    "WallThickness": "300",
+    "VisionPanelWidth": "200",
+    "VisionPanelOption": "Vision Panel - 200mm x 600mm, Triple Glazed Safety Glass with Firelite centre pane",
+    "VisionPanelOpeningHeight": "600",
+    "VisionPanelOffset": "165",
+    "VisionPanelHeight": "1250",
+    "Version": "1",
+    "Uniclass2015Version": "Products v1.2",
+    "Uniclass2015Reference": "Pr_30_59_24_16",
+    "Uniclass2015Description": "Composite doorsets",
+    "Uniclass2": "45-60-03/417",
+    "Type IFC Predefined Type": "DOOR",
+    "Translucency": "0",
+    "ThermalTransmittanceWinter": "0",
+    "ThermalTransmittanceSummer": "0",
+    "ThermalTransmittance": "0",
+    "TagNumber": "n/a",
+    "SustainabilityPerformance": "n/a",
+    "SolarHeatGainTransmittance": "0",
+    "SmokeStop": "假",
+    "Size": "1050x2040",
+    "Shape": "Rectangular",
+    "SerialNumber": "n/a",
+    "SelfClosing": "假",
+    "SecurityRating": "n/a",
+    "Revision": "n/a",
+    "ReplacementCost": "n/a",
+    "Reflectivity": "0",
+    "Reference": "n/a",
+    "PullHandleOption": "25x300 Stainless Steel Pull Handle without roses",
+    "ProductInformation": "www.dortek.com/door_type/grp",
+    "NominalWidth": "1125",
+    "NominalLength": "96",
+    "NominalHeight": "2079",
+    "Name": "CompositeDoorsets_HygienicGRP-60MinFRPair_DortekLtd",
+    "NBSTypeID": "n/a",
+    "NBSReference": "45-25-28/342",
+    "NBSOfficeMasterTag": "n/a",
+    "NBSNote": "n/a",
+    "NBSDescription": "Composite doorsets",
+    "NBSCertification": "http://www.nationalbimlibrary.com/cert/viuio225",
+    "MoistureAbsorption": "None",
+    "ModelReference": "Hygienic Hinged Door Pair 60 min FR",
+    "ModelNumber": "F60-0D-SA",
+    "Material": "GRP",
+    "ManufacturerURL": "www.dortek.com",
+    "ManufacturerName": "Dortek Ltd",
+    "ManufacturerDetailsUSA": "Dortek USA, One Boston Place, Suite 2600, Boston, MA 02108",
+    "ManufacturerDetailsUK": "Dortek UK, St Mark Street, Hull, HU8 7ED, United Kingdom",
+    "ManufacturerDetailsSGP": "Dortek Singapore, Dortek Hygienic Door Systems Pte Ltd, 627A Aljunied Road, BizTech Centre 04-06, Singapore, 389842",
+    "ManufacturerDetailsIRL": "Dortek Ireland, Bond Street, Wicklow Town, County Wicklow, Ireland",
+    "Keynote": "Pr_30_59_24_16",
+    "IsWired": "假",
+    "IsTempered": "假",
+    "IsLaminated": "假",
+    "IsFireRated": "真",
+    "IsExternal": "假",
+    "IsCoated": "假",
+    "InstallationDate": "1900-12-31T23:59:59",
+    "Infiltration": "0",
+    "IfcExportType": "DOOR",
+    "IfcExportAs": "IfcDoorStyle",
+    "HasAutomationUnit": "真",
+    "HasAutomationError": "真",
+    "HasVisionPanel": "真",
+    "Thickness": "40",
+    "Thermal Resistance (R)": "118.872",
+    "SurfaceMaterial": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+    "Rough Width": "1125",
+    "Rough Height": "2079",
+    "PushPlateOption": "Push Plate",
+    "Option": "Automation Unit",
+    "Operation": "Single Swing",
+    "HasPushPlate": "真",
+    "HasPullHandle": "真",
+    "HingeSetOption": "6 Hinge Ironmongery Set",
+    "HingeParamControl": "304.8",
+    "HingeIronmongeryOption": "304.8",
+    "HasKickplate": "真",
+    "HasFireSignage": "真",
+    "HasDoorClosers": "假",
+    "Has10HingeIronmongerySet": "假",
+    "Has8HingeIronmongerySet": "假",
+    "Has6HingeIronmongerySet": "真",
+    "HandleOffset": "81",
+    "HandleHeight": "1350",
+    "HandicapAccessible": "假",
+    "Grade": "n/a",
+    "GlazingAreaFraction": "0",
+    "GlassThickness3": "0",
+    "GlassThickness2": "0",
+    "GlassThickness1": "0",
+    "GlassLayers": "0",
+    "GlassColor": "n/a",
+    "Function": "0",
+    "Height": "2040",
+    "Wall Closure": "0",
+    "Width": "1050",
+    "FrameThickness": "96",
+    "FrameSeal": "Dortek fire doors have a concealed intumescent strip which is activated under heat",
+    "FrameProtection": "3mm thick ribbed rubber standard colour grey, bonded to door leaf. Other options available on request. Please contact Dortek direct for further information",
+    "FireSignageOffset": "81",
+    "FireSignageHeight": "1600",
+    "FireRating": "FD60",
+    "FireExit": "真",
+    "Fire Rating": "FD60",
+    "FirePerformance": "As per the Building Regulations and Fire Officer requirement, tested to BS 476:22",
+    "Finish": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+    "FillGas": "n/a",
+    "Features": "n/a",
+    "Facing": "Seamless moulded fire retardant polyster 2.5mm thick",
+    "Export Type to IFC As": "IfcDoorStyle",
+    "ExpectedLife": "25",
+    "DurationUnit": "year",
+    "DoorWidth": "522",
+    "DoorIntegrity": "60 minute fire protection if fire rated",
+    "Core": "Vermiculite board, 35mm thick and of 380kg per cubic metre density",
+    "ContactTelephoneNumber": "UK: +44 (0) 1482 226848; IRL: +353 (0) 404 67101; USA: +1 617 401 8226; SGP: +65 67411787",
+    "ContactFaxNumber": "UK: +44 (0) 1482 226843; IRL: +353 (0) 404 67012",
+    "ContactEmailAddressUSA": "us-sales@dortek.com",
+    "ContactEmailAddressUK": "info@dortek.com",
+    "ContactEmailAddressSGP": "info@dortek.com",
+    "ContactEmailAddressIRL": "ireland@dortek.com",
+    "Construction Type": "The doors shall be seamless glass-fibre reinforced polyster moulded around non-organic hi density closed cell core - 40mm thick",
+    "Constituents": "n/a",
+    "Color": "Mint Turquoise",
+    "CodePerformance": "n/a",
+    "Category": "Pr_30_59_24_16: Composite doorsets",
+    "BeamRadiationTransmittance": "0",
+    "BaseClearance": "6",
+    "BarCode": "n/a",
+    "BIMObjectName": "BIMBox_DortekLtd_CompositeDoorsets_HygienicGRP-60MinFRPair",
+    "AutomationError": "Error, Automation Unit cannot be used with door blades under 725mm",
+    "Author": "BIMBox",
+    "AssetType": "Fixed",
+    "AssetIdentifier": "n/a",
+    "Applications": "Pharmaceutical Facilities, Food Industries, Hospitals / Health Care Sector, Retail, Leisure Industry, Manufacturing, Education",
+    "AdditionalFrameMaterial": "Additional powder colour options available on request. Please contact Dortek Ltd direct for further information",
+    "AcousticRating": "n/a",
+    "AccessibilityPerformance": "n/a",
+    "symbol_name": "Door_17",
+    "plugin": "Revit实体",
+    " ": "假",
+    "__createSolid": "假",
+    "__createMesh": "真",
+    "__createPolygon": "假",
+    "IFC_UUID": "{F7D3C0FD-D292-11F1-BF27-010101010000}",
+    "instanceID": "10617",
+    "prm0_name": "GlobalId",
+    "prm0_type": "16391",
+    "prm1_name": "OwnerHistory",
+    "prm1_type": "16385",
+    "prm1_value": "0",
+    "prm2_name": "Name",
+    "prm2_type": "16391",
+    "prm3_name": "Description",
+    "prm3_type": "16391",
+    "prm4_name": "ObjectType",
+    "prm4_type": "16391",
+    "prm5_name": "ObjectPlacement",
+    "prm5_type": "16385",
+    "prm5_value": "0",
+    "prm6_name": "Representation",
+    "prm6_type": "16385",
+    "prm6_value": "0",
+    "prm7_name": "Tag",
+    "prm7_type": "16391",
+    "prm8_name": "CompositionType",
+    "prm8_type": "16392",
+    "Default Elevation": "1219.2",
+    "Frame Thickness": "80",
+    "Void Thickness": "40",
+    "Void Extru Start": "4",
+    "Void Extru End": "-4",
+    "Vision Panel Width": "200",
+    "Vision Panel Offset": "165",
+    "Vision Panel Opening Height": "600",
+    "Vision Panel Height Offset": "1250",
+    "Vision Panel": "真",
+    "Base Clearance": "6",
+    "Hinge 2": "770",
+    "10 Hinge Ironmongery Set": "假",
+    "8 Hinge Ironmongery Set": "假",
+    "6 Hinge Ironmongery Set": "真",
+    "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+    "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+    "Length": "287",
+    "Has Pull Handle": "真",
+    "Depth": "60",
+    "Wall Thickness": "150",
+    "Uniclass2015": "30_36_59_15",
+    "TypeName": "Automation Unit",
+    "SpareParts": "n/a",
+    "ExtIdentifier": "n/a",
+    "DoorOffset": "27",
+    "CreatedOn": "2015.20.08",
+    "CreatedBy": "Dortek",
+    "COBieDescription": "Dortek Automation System for GRP and Stainless Steel Doors"
+  },
+  "uuid": "eb0ece93-cd0b-490d-907a-0af42ad6d389",
+  "class": "Mechanical Equipment",
+  "layer": "Ref. Level-1",
+  "geometry": {
+    "units": "mm",
+    "height": 329.00000000000364,
+    "width": 1125.0000000000036,
+    "depth": 2179.000000000011,
+    "center_3d": [
+      18967.95398499305,
+      2426.4999999999955,
+      1089.5000000000055
+    ]
+  },
+  "type_code": 15,
+  "type_name": "Symbol",
+  "vw_name": "none",
+  "records": {
+    "Door_17 _ 1050mm x 2040mm": {
+      "Assembly Code": "C1020300",
+      "Cost": "0",
+      "Description": "ModelReference",
+      "Keynite": "",
+      "Manufacturer": "info@dortek.com",
+      "Model": "F60-0D-SA",
+      "Type Comments": "n/a",
+      "Type Image": "",
+      "URL": "www.dortek.com",
+      "WarrantyStartDate": "1900-12-31T23:59:59",
+      "WarrantyGuarantorParts": "sales@dortek.com",
+      "WarrantyGuarantorLabor": "sales@dortek.com",
+      "WarrantyDurationUnit": "month",
+      "WarrantyDurationParts": "12",
+      "WarrantyDurationLabor": "12",
+      "WarrantyDescription": "12 Months Labor and Parts Warranty",
+      "WallThickness": "300",
+      "VisionPanelWidth": "200",
+      "VisionPanelOption": "Vision Panel - 200mm x 600mm, Triple Glazed Safety Glass with Firelite centre pane",
+      "VisionPanelOpeningHeight": "600",
+      "VisionPanelOffset": "165",
+      "VisionPanelHeight": "1250",
+      "Version": "1",
+      "Uniclass2015Version": "Products v1.2",
+      "Uniclass2015Reference": "Pr_30_59_24_16",
+      "Uniclass2015Description": "Composite doorsets",
+      "Uniclass2": "45-60-03/417",
+      "Type IFC Predefined Type": "DOOR",
+      "Translucency": "0",
+      "ThermalTransmittanceWinter": "0",
+      "ThermalTransmittanceSummer": "0",
+      "ThermalTransmittance": "0",
+      "TagNumber": "n/a",
+      "SustainabilityPerformance": "n/a",
+      "SolarHeatGainTransmittance": "0",
+      "SmokeStop": "假",
+      "Size": "1050x2040",
+      "Shape": "Rectangular",
+      "SerialNumber": "n/a",
+      "SelfClosing": "假",
+      "SecurityRating": "n/a",
+      "Revision": "n/a",
+      "ReplacementCost": "n/a",
+      "Reflectivity": "0",
+      "Reference": "n/a",
+      "PullHandleOption": "25x300 Stainless Steel Pull Handle without roses",
+      "ProductInformation": "www.dortek.com/door_type/grp",
+      "NominalWidth": "1125",
+      "NominalLength": "96",
+      "NominalHeight": "2079",
+      "Name": "CompositeDoorsets_HygienicGRP-60MinFRPair_DortekLtd",
+      "NBSTypeID": "n/a",
+      "NBSReference": "45-25-28/342",
+      "NBSOfficeMasterTag": "n/a",
+      "NBSNote": "n/a",
+      "NBSDescription": "Composite doorsets",
+      "NBSCertification": "http://www.nationalbimlibrary.com/cert/viuio225",
+      "MoistureAbsorption": "None",
+      "ModelReference": "Hygienic Hinged Door Pair 60 min FR",
+      "ModelNumber": "F60-0D-SA",
+      "Material": "GRP",
+      "ManufacturerURL": "www.dortek.com",
+      "ManufacturerName": "Dortek Ltd",
+      "ManufacturerDetailsUSA": "Dortek USA, One Boston Place, Suite 2600, Boston, MA 02108",
+      "ManufacturerDetailsUK": "Dortek UK, St Mark Street, Hull, HU8 7ED, United Kingdom",
+      "ManufacturerDetailsSGP": "Dortek Singapore, Dortek Hygienic Door Systems Pte Ltd, 627A Aljunied Road, BizTech Centre 04-06, Singapore, 389842",
+      "ManufacturerDetailsIRL": "Dortek Ireland, Bond Street, Wicklow Town, County Wicklow, Ireland",
+      "Keynote": "Pr_30_59_24_16",
+      "IsWired": "假",
+      "IsTempered": "假",
+      "IsLaminated": "假",
+      "IsFireRated": "真",
+      "IsExternal": "假",
+      "IsCoated": "假",
+      "InstallationDate": "1900-12-31T23:59:59",
+      "Infiltration": "0",
+      "IfcExportType": "DOOR",
+      "IfcExportAs": "IfcDoorStyle",
+      "HasAutomationUnit": "真",
+      "HasAutomationError": "真",
+      "HasVisionPanel": "真",
+      "Thickness": "40",
+      "Thermal Resistance (R)": "118.872",
+      "SurfaceMaterial": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+      "Rough Width": "1125",
+      "Rough Height": "2079",
+      "PushPlateOption": "Push Plate",
+      "Option": "Automation Unit",
+      "Operation": "Single Swing",
+      "HasPushPlate": "真",
+      "HasPullHandle": "真",
+      "HingeSetOption": "6 Hinge Ironmongery Set",
+      "HingeParamControl": "304.8",
+      "HingeIronmongeryOption": "304.8",
+      "HasKickplate": "真",
+      "HasFireSignage": "真",
+      "HasDoorClosers": "假",
+      "Has10HingeIronmongerySet": "假",
+      "Has8HingeIronmongerySet": "假",
+      "Has6HingeIronmongerySet": "真",
+      "HandleOffset": "81",
+      "HandleHeight": "1350",
+      "HandicapAccessible": "假",
+      "Grade": "n/a",
+      "GlazingAreaFraction": "0",
+      "GlassThickness3": "0",
+      "GlassThickness2": "0",
+      "GlassThickness1": "0",
+      "GlassLayers": "0",
+      "GlassColor": "n/a",
+      "Function": "0",
+      "Height": "2040",
+      "Wall Closure": "0",
+      "Width": "1050",
+      "FrameThickness": "96",
+      "FrameSeal": "Dortek fire doors have a concealed intumescent strip which is activated under heat",
+      "FrameProtection": "3mm thick ribbed rubber standard colour grey, bonded to door leaf. Other options available on request. Please contact Dortek direct for further information",
+      "FireSignageOffset": "81",
+      "FireSignageHeight": "1600",
+      "FireRating": "FD60",
+      "FireExit": "真",
+      "Fire Rating": "FD60",
+      "FirePerformance": "As per the Building Regulations and Fire Officer requirement, tested to BS 476:22",
+      "Finish": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+      "FillGas": "n/a",
+      "Features": "n/a",
+      "Facing": "Seamless moulded fire retardant polyster 2.5mm thick",
+      "Export Type to IFC As": "IfcDoorStyle",
+      "ExpectedLife": "25",
+      "DurationUnit": "year",
+      "DoorWidth": "522",
+      "DoorIntegrity": "60 minute fire protection if fire rated",
+      "Core": "Vermiculite board, 35mm thick and of 380kg per cubic metre density",
+      "ContactTelephoneNumber": "UK: +44 (0) 1482 226848; IRL: +353 (0) 404 67101; USA: +1 617 401 8226; SGP: +65 67411787",
+      "ContactFaxNumber": "UK: +44 (0) 1482 226843; IRL: +353 (0) 404 67012",
+      "ContactEmailAddressUSA": "us-sales@dortek.com",
+      "ContactEmailAddressUK": "info@dortek.com",
+      "ContactEmailAddressSGP": "info@dortek.com",
+      "ContactEmailAddressIRL": "ireland@dortek.com",
+      "Construction Type": "The doors shall be seamless glass-fibre reinforced polyster moulded around non-organic hi density closed cell core - 40mm thick",
+      "Constituents": "n/a",
+      "Color": "Mint Turquoise",
+      "CodePerformance": "n/a",
+      "Category": "Pr_30_59_24_16: Composite doorsets",
+      "BeamRadiationTransmittance": "0",
+      "BaseClearance": "6",
+      "BarCode": "n/a",
+      "BIMObjectName": "BIMBox_DortekLtd_CompositeDoorsets_HygienicGRP-60MinFRPair",
+      "AutomationError": "Error, Automation Unit cannot be used with door blades under 725mm",
+      "Author": "BIMBox",
+      "AssetType": "Fixed",
+      "AssetIdentifier": "n/a",
+      "Applications": "Pharmaceutical Facilities, Food Industries, Hospitals / Health Care Sector, Retail, Leisure Industry, Manufacturing, Education",
+      "AdditionalFrameMaterial": "Additional powder colour options available on request. Please contact Dortek Ltd direct for further information",
+      "AcousticRating": "n/a",
+      "AccessibilityPerformance": "n/a"
+    }
+  },
+  "symbol_name": "Door_17",
+  "symbol_definition": {
+    "symbol_name": "Door_17",
+    "records": {
+      "Door_17 _ 1050mm x 2040mm": {
+        "Assembly Code": "C1020300",
+        "Cost": "0",
+        "Description": "ModelReference",
+        "Keynite": "",
+        "Manufacturer": "info@dortek.com",
+        "Model": "F60-0D-SA",
+        "Type Comments": "n/a",
+        "Type Image": "",
+        "URL": "www.dortek.com",
+        "WarrantyStartDate": "1900-12-31T23:59:59",
+        "WarrantyGuarantorParts": "sales@dortek.com",
+        "WarrantyGuarantorLabor": "sales@dortek.com",
+        "WarrantyDurationUnit": "month",
+        "WarrantyDurationParts": "12",
+        "WarrantyDurationLabor": "12",
+        "WarrantyDescription": "12 Months Labor and Parts Warranty",
+        "WallThickness": "300",
+        "VisionPanelWidth": "200",
+        "VisionPanelOption": "Vision Panel - 200mm x 600mm, Triple Glazed Safety Glass with Firelite centre pane",
+        "VisionPanelOpeningHeight": "600",
+        "VisionPanelOffset": "165",
+        "VisionPanelHeight": "1250",
+        "Version": "1",
+        "Uniclass2015Version": "Products v1.2",
+        "Uniclass2015Reference": "Pr_30_59_24_16",
+        "Uniclass2015Description": "Composite doorsets",
+        "Uniclass2": "45-60-03/417",
+        "Type IFC Predefined Type": "DOOR",
+        "Translucency": "0",
+        "ThermalTransmittanceWinter": "0",
+        "ThermalTransmittanceSummer": "0",
+        "ThermalTransmittance": "0",
+        "TagNumber": "n/a",
+        "SustainabilityPerformance": "n/a",
+        "SolarHeatGainTransmittance": "0",
+        "SmokeStop": "假",
+        "Size": "1050x2040",
+        "Shape": "Rectangular",
+        "SerialNumber": "n/a",
+        "SelfClosing": "假",
+        "SecurityRating": "n/a",
+        "Revision": "n/a",
+        "ReplacementCost": "n/a",
+        "Reflectivity": "0",
+        "Reference": "n/a",
+        "PullHandleOption": "25x300 Stainless Steel Pull Handle without roses",
+        "ProductInformation": "www.dortek.com/door_type/grp",
+        "NominalWidth": "1125",
+        "NominalLength": "96",
+        "NominalHeight": "2079",
+        "Name": "CompositeDoorsets_HygienicGRP-60MinFRPair_DortekLtd",
+        "NBSTypeID": "n/a",
+        "NBSReference": "45-25-28/342",
+        "NBSOfficeMasterTag": "n/a",
+        "NBSNote": "n/a",
+        "NBSDescription": "Composite doorsets",
+        "NBSCertification": "http://www.nationalbimlibrary.com/cert/viuio225",
+        "MoistureAbsorption": "None",
+        "ModelReference": "Hygienic Hinged Door Pair 60 min FR",
+        "ModelNumber": "F60-0D-SA",
+        "Material": "GRP",
+        "ManufacturerURL": "www.dortek.com",
+        "ManufacturerName": "Dortek Ltd",
+        "ManufacturerDetailsUSA": "Dortek USA, One Boston Place, Suite 2600, Boston, MA 02108",
+        "ManufacturerDetailsUK": "Dortek UK, St Mark Street, Hull, HU8 7ED, United Kingdom",
+        "ManufacturerDetailsSGP": "Dortek Singapore, Dortek Hygienic Door Systems Pte Ltd, 627A Aljunied Road, BizTech Centre 04-06, Singapore, 389842",
+        "ManufacturerDetailsIRL": "Dortek Ireland, Bond Street, Wicklow Town, County Wicklow, Ireland",
+        "Keynote": "Pr_30_59_24_16",
+        "IsWired": "假",
+        "IsTempered": "假",
+        "IsLaminated": "假",
+        "IsFireRated": "真",
+        "IsExternal": "假",
+        "IsCoated": "假",
+        "InstallationDate": "1900-12-31T23:59:59",
+        "Infiltration": "0",
+        "IfcExportType": "DOOR",
+        "IfcExportAs": "IfcDoorStyle",
+        "HasAutomationUnit": "真",
+        "HasAutomationError": "真",
+        "HasVisionPanel": "真",
+        "Thickness": "40",
+        "Thermal Resistance (R)": "118.872",
+        "SurfaceMaterial": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+        "Rough Width": "1125",
+        "Rough Height": "2079",
+        "PushPlateOption": "Push Plate",
+        "Option": "Automation Unit",
+        "Operation": "Single Swing",
+        "HasPushPlate": "真",
+        "HasPullHandle": "真",
+        "HingeSetOption": "6 Hinge Ironmongery Set",
+        "HingeParamControl": "304.8",
+        "HingeIronmongeryOption": "304.8",
+        "HasKickplate": "真",
+        "HasFireSignage": "真",
+        "HasDoorClosers": "假",
+        "Has10HingeIronmongerySet": "假",
+        "Has8HingeIronmongerySet": "假",
+        "Has6HingeIronmongerySet": "真",
+        "HandleOffset": "81",
+        "HandleHeight": "1350",
+        "HandicapAccessible": "假",
+        "Grade": "n/a",
+        "GlazingAreaFraction": "0",
+        "GlassThickness3": "0",
+        "GlassThickness2": "0",
+        "GlassThickness1": "0",
+        "GlassLayers": "0",
+        "GlassColor": "n/a",
+        "Function": "0",
+        "Height": "2040",
+        "Wall Closure": "0",
+        "Width": "1050",
+        "FrameThickness": "96",
+        "FrameSeal": "Dortek fire doors have a concealed intumescent strip which is activated under heat",
+        "FrameProtection": "3mm thick ribbed rubber standard colour grey, bonded to door leaf. Other options available on request. Please contact Dortek direct for further information",
+        "FireSignageOffset": "81",
+        "FireSignageHeight": "1600",
+        "FireRating": "FD60",
+        "FireExit": "真",
+        "Fire Rating": "FD60",
+        "FirePerformance": "As per the Building Regulations and Fire Officer requirement, tested to BS 476:22",
+        "Finish": "Smooth non-porous fire retardant gelcoat finish with built in colour",
+        "FillGas": "n/a",
+        "Features": "n/a",
+        "Facing": "Seamless moulded fire retardant polyster 2.5mm thick",
+        "Export Type to IFC As": "IfcDoorStyle",
+        "ExpectedLife": "25",
+        "DurationUnit": "year",
+        "DoorWidth": "522",
+        "DoorIntegrity": "60 minute fire protection if fire rated",
+        "Core": "Vermiculite board, 35mm thick and of 380kg per cubic metre density",
+        "ContactTelephoneNumber": "UK: +44 (0) 1482 226848; IRL: +353 (0) 404 67101; USA: +1 617 401 8226; SGP: +65 67411787",
+        "ContactFaxNumber": "UK: +44 (0) 1482 226843; IRL: +353 (0) 404 67012",
+        "ContactEmailAddressUSA": "us-sales@dortek.com",
+        "ContactEmailAddressUK": "info@dortek.com",
+        "ContactEmailAddressSGP": "info@dortek.com",
+        "ContactEmailAddressIRL": "ireland@dortek.com",
+        "Construction Type": "The doors shall be seamless glass-fibre reinforced polyster moulded around non-organic hi density closed cell core - 40mm thick",
+        "Constituents": "n/a",
+        "Color": "Mint Turquoise",
+        "CodePerformance": "n/a",
+        "Category": "Pr_30_59_24_16: Composite doorsets",
+        "BeamRadiationTransmittance": "0",
+        "BaseClearance": "6",
+        "BarCode": "n/a",
+        "BIMObjectName": "BIMBox_DortekLtd_CompositeDoorsets_HygienicGRP-60MinFRPair",
+        "AutomationError": "Error, Automation Unit cannot be used with door blades under 725mm",
+        "Author": "BIMBox",
+        "AssetType": "Fixed",
+        "AssetIdentifier": "n/a",
+        "Applications": "Pharmaceutical Facilities, Food Industries, Hospitals / Health Care Sector, Retail, Leisure Industry, Manufacturing, Education",
+        "AdditionalFrameMaterial": "Additional powder colour options available on request. Please contact Dortek Ltd direct for further information",
+        "AcousticRating": "n/a",
+        "AccessibilityPerformance": "n/a"
+      }
+    },
+    "contents": [
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "vw_name": "none",
+        "plugin_object": {
+          "plugin": "RevitEntity",
+          "plugin_localized": "Revit实体",
+          "style": "",
+          "parameters": {
+            "__new": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          },
+          "parameters_localized": {
+            " ": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          }
+        },
+        "records": {
+          "NNA_IfcBuildingElementProxy": {
+            "IFC_UUID": "{F7D3C0FD-D292-11F1-BF27-010101010000}",
+            "instanceID": "10617",
+            "prm0_name": "GlobalId",
+            "prm0_type": "16391",
+            "prm0_value": "",
+            "prm1_name": "OwnerHistory",
+            "prm1_type": "16385",
+            "prm1_value": "0",
+            "prm2_name": "Name",
+            "prm2_type": "16391",
+            "prm2_value": "",
+            "prm3_name": "Description",
+            "prm3_type": "16391",
+            "prm3_value": "",
+            "prm4_name": "ObjectType",
+            "prm4_type": "16391",
+            "prm4_value": "",
+            "prm5_name": "ObjectPlacement",
+            "prm5_type": "16385",
+            "prm5_value": "0",
+            "prm6_name": "Representation",
+            "prm6_type": "16385",
+            "prm6_value": "0",
+            "prm7_name": "Tag",
+            "prm7_type": "16391",
+            "prm7_value": "",
+            "prm8_name": "CompositionType",
+            "prm8_type": "16392",
+            "prm8_value": ""
+          }
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Pull_Handle _ Nested-Door-Inte": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "F768 - Nested-Door-Internal-Dortek-Pull_Handle Nested-Door",
+        "symbol_definition": {
+          "symbol_name": "F768 - Nested-Door-Internal-Dortek-Pull_Handle Nested-Door",
+          "records": {
+            "Nested-Door-Internal-Dortek-Pull_Handle _ Nested-Door-Inte": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Default Elevation": "1219.2"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C109-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10625",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C10C-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10627",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C10F-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10629",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Sealant_Strip _ Nested-Door-In": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Rough Width": "1600",
+            "Rough Height": "1499.44352661",
+            "Frame Thickness": "80",
+            "Default Elevation": "0"
+          }
+        },
+        "symbol_name": "13E2D - Nested-Door-Internal-Dortek-Sealant_Strip Nested-D",
+        "symbol_definition": {
+          "symbol_name": "13E2D - Nested-Door-Internal-Dortek-Sealant_Strip Nested-D",
+          "records": {
+            "Nested-Door-Internal-Dortek-Sealant_Strip _ Nested-Door-In": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Rough Width": "1600",
+              "Rough Height": "1499.44352661",
+              "Frame Thickness": "80",
+              "Default Elevation": "0"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C112-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10631",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C115-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10633",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C118-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10635",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-K_Type_Pair _ Nested-Door-Inte": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Void Thickness": "40",
+            "Void Extru Start": "4",
+            "Void Extru End": "-4",
+            "Vision Panel Width": "200",
+            "Vision Panel Offset": "165",
+            "Vision Panel Opening Height": "600",
+            "Vision Panel Height Offset": "1250",
+            "Vision Panel": "真",
+            "Height": "2040",
+            "Width": "2850",
+            "Default Elevation": "0",
+            "Base Clearance": "6"
+          }
+        },
+        "symbol_name": "13E2C - Nested-Door-Internal-Dortek-K_Type_Pair Nested-Doo",
+        "symbol_definition": {
+          "symbol_name": "13E2C - Nested-Door-Internal-Dortek-K_Type_Pair Nested-Doo",
+          "records": {
+            "Nested-Door-Internal-Dortek-K_Type_Pair _ Nested-Door-Inte": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Void Thickness": "40",
+              "Void Extru Start": "4",
+              "Void Extru End": "-4",
+              "Vision Panel Width": "200",
+              "Vision Panel Offset": "165",
+              "Vision Panel Opening Height": "600",
+              "Vision Panel Height Offset": "1250",
+              "Vision Panel": "真",
+              "Height": "2040",
+              "Width": "2850",
+              "Default Elevation": "0",
+              "Base Clearance": "6"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C11B-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10637",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C11E-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10639",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C121-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10641",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C124-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10643",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C127-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10645",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C12A-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10647",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C12D-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10649",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C130-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10651",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C133-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10653",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C136-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10655",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Pull_Handle _ Nested-Door-Inte": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "F76A - Nested-Door-Internal-Dortek-Pull_Handle Nested-Door",
+        "symbol_definition": {
+          "symbol_name": "F76A - Nested-Door-Internal-Dortek-Pull_Handle Nested-Door",
+          "records": {
+            "Nested-Door-Internal-Dortek-Pull_Handle _ Nested-Door-Inte": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Default Elevation": "1219.2"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C139-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10657",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C13C-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10659",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C13F-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10661",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Pair-Dortek-F_Type-Hinge_Sets-Stainle": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Width": "825",
+            "Hinge 2": "770",
+            "Height": "2040",
+            "Default Elevation": "0",
+            "10 Hinge Ironmongery Set": "假",
+            "8 Hinge Ironmongery Set": "假",
+            "6 Hinge Ironmongery Set": "真"
+          }
+        },
+        "symbol_name": "13E2E - Nested-Door-Internal-Pair-Dortek-F_Type-Hinge_Sets",
+        "symbol_definition": {
+          "symbol_name": "13E2E - Nested-Door-Internal-Pair-Dortek-F_Type-Hinge_Sets",
+          "records": {
+            "Nested-Door-Internal-Pair-Dortek-F_Type-Hinge_Sets-Stainle": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Width": "825",
+              "Hinge 2": "770",
+              "Height": "2040",
+              "Default Elevation": "0",
+              "10 Hinge Ironmongery Set": "假",
+              "8 Hinge Ironmongery Set": "假",
+              "6 Hinge Ironmongery Set": "真"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C142-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10663",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C145-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10665",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C148-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10667",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C14B-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10669",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C14E-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10671",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C151-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10673",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C154-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10675",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C157-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10677",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Signage-Internal-Dortek-Fire_Door_Sign _ Nested-Sig": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Cost": "0",
+            "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Assembly Code": "",
+            "Default Elevation": "0"
+          }
+        },
+        "symbol_name": "F76C - Nested-Signage-Internal-Dortek-Fire_Door_Sign Neste",
+        "symbol_definition": {
+          "symbol_name": "F76C - Nested-Signage-Internal-Dortek-Fire_Door_Sign Neste",
+          "records": {
+            "Nested-Signage-Internal-Dortek-Fire_Door_Sign _ Nested-Sig": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+              "Cost": "0",
+              "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+              "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+              "Assembly Code": "",
+              "Default Elevation": "0"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C15A-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10679",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C15D-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10681",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C160-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10683",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C163-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10685",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Signage-Internal-Dortek-Fire_Door_Sign _ Nested-Sig": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Cost": "0",
+            "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Assembly Code": "",
+            "Default Elevation": "0"
+          }
+        },
+        "symbol_name": "F76C - Nested-Signage-Internal-Dortek-Fire_Door_Sign Neste"
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Signage-Internal-Dortek-Fire_Door_Sign _ Nested-Sig": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Cost": "0",
+            "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Assembly Code": "",
+            "Default Elevation": "0"
+          }
+        },
+        "symbol_name": "F76C - Nested-Signage-Internal-Dortek-Fire_Door_Sign Neste"
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Signage-Internal-Dortek-Fire_Door_Sign _ Nested-Sig": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Cost": "0",
+            "Type Image": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Keynite": "Face fixed door symbol for fire door aplication  to BS5499:52002",
+            "Assembly Code": "",
+            "Default Elevation": "0"
+          }
+        },
+        "symbol_name": "F76C - Nested-Signage-Internal-Dortek-Fire_Door_Sign Neste"
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "vw_name": "none",
+        "plugin_object": {
+          "plugin": "RevitEntity",
+          "plugin_localized": "Revit实体",
+          "style": "",
+          "parameters": {
+            "__new": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          },
+          "parameters_localized": {
+            " ": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          }
+        },
+        "records": {
+          "NNA_IfcBuildingElementProxy": {
+            "IFC_UUID": "{F7D3C100-D292-11F1-BF27-010101010000}",
+            "instanceID": "10619",
+            "prm0_name": "GlobalId",
+            "prm0_type": "16391",
+            "prm0_value": "",
+            "prm1_name": "OwnerHistory",
+            "prm1_type": "16385",
+            "prm1_value": "0",
+            "prm2_name": "Name",
+            "prm2_type": "16391",
+            "prm2_value": "",
+            "prm3_name": "Description",
+            "prm3_type": "16391",
+            "prm3_value": "",
+            "prm4_name": "ObjectType",
+            "prm4_type": "16391",
+            "prm4_value": "",
+            "prm5_name": "ObjectPlacement",
+            "prm5_type": "16385",
+            "prm5_value": "0",
+            "prm6_name": "Representation",
+            "prm6_type": "16385",
+            "prm6_value": "0",
+            "prm7_name": "Tag",
+            "prm7_type": "16391",
+            "prm7_value": "",
+            "prm8_name": "CompositionType",
+            "prm8_type": "16392",
+            "prm8_value": ""
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "vw_name": "none",
+        "plugin_object": {
+          "plugin": "RevitEntity",
+          "plugin_localized": "Revit实体",
+          "style": "",
+          "parameters": {
+            "__new": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          },
+          "parameters_localized": {
+            " ": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          }
+        },
+        "records": {
+          "NNA_IfcBuildingElementProxy": {
+            "IFC_UUID": "{F7D3C103-D292-11F1-BF27-010101010000}",
+            "instanceID": "10621",
+            "prm0_name": "GlobalId",
+            "prm0_type": "16391",
+            "prm0_value": "",
+            "prm1_name": "OwnerHistory",
+            "prm1_type": "16385",
+            "prm1_value": "0",
+            "prm2_name": "Name",
+            "prm2_type": "16391",
+            "prm2_value": "",
+            "prm3_name": "Description",
+            "prm3_type": "16391",
+            "prm3_value": "",
+            "prm4_name": "ObjectType",
+            "prm4_type": "16391",
+            "prm4_value": "",
+            "prm5_name": "ObjectPlacement",
+            "prm5_type": "16385",
+            "prm5_value": "0",
+            "prm6_name": "Representation",
+            "prm6_type": "16385",
+            "prm6_value": "0",
+            "prm7_name": "Tag",
+            "prm7_type": "16391",
+            "prm7_value": "",
+            "prm8_name": "CompositionType",
+            "prm8_type": "16392",
+            "prm8_value": ""
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "vw_name": "none",
+        "plugin_object": {
+          "plugin": "RevitEntity",
+          "plugin_localized": "Revit实体",
+          "style": "",
+          "parameters": {
+            "__new": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          },
+          "parameters_localized": {
+            " ": "假",
+            "__createSolid": "假",
+            "__createMesh": "真",
+            "__createPolygon": "假"
+          }
+        },
+        "records": {
+          "NNA_IfcBuildingElementProxy": {
+            "IFC_UUID": "{F7D3C106-D292-11F1-BF27-010101010000}",
+            "instanceID": "10623",
+            "prm0_name": "GlobalId",
+            "prm0_type": "16391",
+            "prm0_value": "",
+            "prm1_name": "OwnerHistory",
+            "prm1_type": "16385",
+            "prm1_value": "0",
+            "prm2_name": "Name",
+            "prm2_type": "16391",
+            "prm2_value": "",
+            "prm3_name": "Description",
+            "prm3_type": "16391",
+            "prm3_value": "",
+            "prm4_name": "ObjectType",
+            "prm4_type": "16391",
+            "prm4_value": "",
+            "prm5_name": "ObjectPlacement",
+            "prm5_type": "16385",
+            "prm5_value": "0",
+            "prm6_name": "Representation",
+            "prm6_type": "16385",
+            "prm6_value": "0",
+            "prm7_name": "Tag",
+            "prm7_type": "16391",
+            "prm7_value": "",
+            "prm8_name": "CompositionType",
+            "prm8_type": "16392",
+            "prm8_value": ""
+          }
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Geze-TS_4000 _ Nested-Door-Internal-G": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Length": "287",
+            "Height": "48",
+            "Has Pull Handle": "真",
+            "Depth": "60",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "FBAE - Nested-Door-Internal-Geze-TS_4000 Nested-Door-Inter",
+        "symbol_definition": {
+          "symbol_name": "FBAE - Nested-Door-Internal-Geze-TS_4000 Nested-Door-Inter",
+          "records": {
+            "Nested-Door-Internal-Geze-TS_4000 _ Nested-Door-Internal-G": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Length": "287",
+              "Height": "48",
+              "Has Pull Handle": "真",
+              "Depth": "60",
+              "Default Elevation": "1219.2"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C166-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10687",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C169-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10689",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C16C-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10691",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C16F-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10693",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C172-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10695",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C175-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10697",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C178-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10699",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C17B-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10701",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C17E-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10703",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C181-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10705",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Geze-TS_4000_RH _ Geze TS 4000": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Length": "287",
+            "Height": "48",
+            "Has Pull Handle": "真",
+            "Depth": "60",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "FF9C - Nested-Door-Internal-Geze-TS_4000_RH Geze TS 4000",
+        "symbol_definition": {
+          "symbol_name": "FF9C - Nested-Door-Internal-Geze-TS_4000_RH Geze TS 4000",
+          "records": {
+            "Nested-Door-Internal-Geze-TS_4000_RH _ Geze TS 4000": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Length": "287",
+              "Height": "48",
+              "Has Pull Handle": "真",
+              "Depth": "60",
+              "Default Elevation": "1219.2"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C184-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10707",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C187-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10709",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C18A-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10711",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C18D-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10713",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Push_Plate _ Nested-Door-Inter": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "1051B - Nested-Door-Internal-Dortek-Push_Plate Nested-Door",
+        "symbol_definition": {
+          "symbol_name": "1051B - Nested-Door-Internal-Dortek-Push_Plate Nested-Door",
+          "records": {
+            "Nested-Door-Internal-Dortek-Push_Plate _ Nested-Door-Inter": {
+              "URL": "",
+              "Type Comments": "",
+              "Model": "",
+              "Manufacturer": "",
+              "Description": "",
+              "Cost": "0",
+              "Type Image": "",
+              "Keynite": "",
+              "Assembly Code": "",
+              "Default Elevation": "1219.2"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C190-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10715",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C193-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10717",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C196-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10719",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Push_Plate _ Nested-Door-Inter": {
+            "URL": "",
+            "Type Comments": "",
+            "Model": "",
+            "Manufacturer": "",
+            "Description": "",
+            "Cost": "0",
+            "Type Image": "",
+            "Keynite": "",
+            "Assembly Code": "",
+            "Default Elevation": "1219.2"
+          }
+        },
+        "symbol_name": "1051B - Nested-Door-Internal-Dortek-Push_Plate Nested-Door"
+      },
+      {
+        "type_code": 15,
+        "type_name": "Symbol",
+        "vw_name": "none",
+        "records": {
+          "Nested-Door-Internal-Dortek-Automation_Unit _ Automation U": {
+            "URL": "",
+            "Type Comments": "Automation Unit",
+            "Model": "Automation Unit",
+            "Manufacturer": "Dortek",
+            "Description": "Automation Unit",
+            "Cost": "0",
+            "Type Image": "Automation Unit",
+            "Keynite": "Automation Unit",
+            "Assembly Code": "D3060800",
+            "Width": "1500",
+            "WarrantyStartDate": "<User Defined>",
+            "WarrantyGuarantorLabor": "sales@dortek.com",
+            "WarrantyDurationUnit": "Months",
+            "WarrantyDurationParts": "12",
+            "WarrantyDurationLabor": "12",
+            "WarrantyDescription": "12 month labour and part warranty",
+            "Wall Thickness": "150",
+            "Uniclass2015": "30_36_59_15",
+            "TypeName": "Automation Unit",
+            "TagNumber": "0.00000",
+            "SustainabilityPerformance": "n/a",
+            "SpareParts": "n/a",
+            "Size": "n/a",
+            "Shape": "n/a",
+            "SerialNumber": "0.0000",
+            "Rough Width": "1925",
+            "ReplacementCost": "0.00",
+            "Operation": "Single  Swing",
+            "Name": "Automation Unit",
+            "ModelReference": "Controlled Door Closer",
+            "ModelNumber": "Automation Unit",
+            "Material": "Metal",
+            "ManufacturerDetailsUSA": "Dortek USA, One Boston Place, Suite 2600, Boston, MA 02108",
+            "ManufacturerDetailsUK": "Dortek UK, St Mark Street, Hull, HU8 7ED, United Kingdom",
+            "ManufacturerDetailsSGP": "Dortek Singapore, Dortek Hygienic Door Systems Pte Ltd, 627A Aljunied Road, BizTech Centre 04-06, Singapore, 389842",
+            "ManufacturerDetailsIRL": "Dortek Ireland, Bond Street, Wicklow Town, County Wicklow, Ireland",
+            "Length": "287",
+            "InstallationDate": "<User Defined>",
+            "Height": "20",
+            "Grade": "n/a",
+            "Fire Rating": "n/a",
+            "Finish": "Stainless Steel",
+            "Features": "n/a",
+            "ExtIdentifier": "n/a",
+            "ExpectedLife": "n/a",
+            "DurationUnit": "Years",
+            "DoorOffset": "27",
+            "Default Elevation": "1219.2",
+            "CreatedOn": "2015.20.08",
+            "CreatedBy": "Dortek",
+            "ContactTelephoneNumber": "UK: +44 (0) 1482 226848; IRL: +353 (0) 404 67101; USA: +1 617 401 8226; SGP: +65 67411787",
+            "ContactFaxNumber": "UK: +44 (0) 1482 226843; IRL: +353 (0) 404 67012",
+            "ContactEmailAddressUSA": "us-sales@dortek.com",
+            "ContactEmailAddressUK": "info@dortek.com",
+            "ContactEmailAddressSGP": "info@dortek.com",
+            "ContactEmailAddressIRL": "ireland@dortek.com",
+            "Constituents": "n/a",
+            "Color": "Silver",
+            "CodePerformance": "n/a",
+            "Category": "30_36_59_15:Controlled door closers",
+            "COBieDescription": "Dortek Automation System for GRP and Stainless Steel Doors",
+            "BarCode": "0.0000",
+            "AssetType": "Fixed",
+            "AssetIdentifier": "n/a",
+            "AccessibilityPerformance": "n/a"
+          }
+        },
+        "symbol_name": "13E2F - Nested-Door-Internal-Dortek-Automation_Unit Automa",
+        "symbol_definition": {
+          "symbol_name": "13E2F - Nested-Door-Internal-Dortek-Automation_Unit Automa",
+          "records": {
+            "Nested-Door-Internal-Dortek-Automation_Unit _ Automation U": {
+              "URL": "",
+              "Type Comments": "Automation Unit",
+              "Model": "Automation Unit",
+              "Manufacturer": "Dortek",
+              "Description": "Automation Unit",
+              "Cost": "0",
+              "Type Image": "Automation Unit",
+              "Keynite": "Automation Unit",
+              "Assembly Code": "D3060800",
+              "Width": "1500",
+              "WarrantyStartDate": "<User Defined>",
+              "WarrantyGuarantorLabor": "sales@dortek.com",
+              "WarrantyDurationUnit": "Months",
+              "WarrantyDurationParts": "12",
+              "WarrantyDurationLabor": "12",
+              "WarrantyDescription": "12 month labour and part warranty",
+              "Wall Thickness": "150",
+              "Uniclass2015": "30_36_59_15",
+              "TypeName": "Automation Unit",
+              "TagNumber": "0.00000",
+              "SustainabilityPerformance": "n/a",
+              "SpareParts": "n/a",
+              "Size": "n/a",
+              "Shape": "n/a",
+              "SerialNumber": "0.0000",
+              "Rough Width": "1925",
+              "ReplacementCost": "0.00",
+              "Operation": "Single  Swing",
+              "Name": "Automation Unit",
+              "ModelReference": "Controlled Door Closer",
+              "ModelNumber": "Automation Unit",
+              "Material": "Metal",
+              "ManufacturerDetailsUSA": "Dortek USA, One Boston Place, Suite 2600, Boston, MA 02108",
+              "ManufacturerDetailsUK": "Dortek UK, St Mark Street, Hull, HU8 7ED, United Kingdom",
+              "ManufacturerDetailsSGP": "Dortek Singapore, Dortek Hygienic Door Systems Pte Ltd, 627A Aljunied Road, BizTech Centre 04-06, Singapore, 389842",
+              "ManufacturerDetailsIRL": "Dortek Ireland, Bond Street, Wicklow Town, County Wicklow, Ireland",
+              "Length": "287",
+              "InstallationDate": "<User Defined>",
+              "Height": "20",
+              "Grade": "n/a",
+              "Fire Rating": "n/a",
+              "Finish": "Stainless Steel",
+              "Features": "n/a",
+              "ExtIdentifier": "n/a",
+              "ExpectedLife": "n/a",
+              "DurationUnit": "Years",
+              "DoorOffset": "27",
+              "Default Elevation": "1219.2",
+              "CreatedOn": "2015.20.08",
+              "CreatedBy": "Dortek",
+              "ContactTelephoneNumber": "UK: +44 (0) 1482 226848; IRL: +353 (0) 404 67101; USA: +1 617 401 8226; SGP: +65 67411787",
+              "ContactFaxNumber": "UK: +44 (0) 1482 226843; IRL: +353 (0) 404 67012",
+              "ContactEmailAddressUSA": "us-sales@dortek.com",
+              "ContactEmailAddressUK": "info@dortek.com",
+              "ContactEmailAddressSGP": "info@dortek.com",
+              "ContactEmailAddressIRL": "ireland@dortek.com",
+              "Constituents": "n/a",
+              "Color": "Silver",
+              "CodePerformance": "n/a",
+              "Category": "30_36_59_15:Controlled door closers",
+              "COBieDescription": "Dortek Automation System for GRP and Stainless Steel Doors",
+              "BarCode": "0.0000",
+              "AssetType": "Fixed",
+              "AssetIdentifier": "n/a",
+              "AccessibilityPerformance": "n/a"
+            }
+          },
+          "contents": [
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C199-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10721",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C19C-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10723",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C19F-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10725",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1A2-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10727",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1A5-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10729",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1A8-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10731",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1AB-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10733",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1AE-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10735",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1B1-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10737",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1B4-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10739",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "假",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1B7-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10741",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            },
+            {
+              "type_code": 86,
+              "type_name": "Plug-in Object",
+              "vw_name": "none",
+              "plugin_object": {
+                "plugin": "RevitEntity",
+                "plugin_localized": "Revit实体",
+                "style": "",
+                "parameters": {
+                  "__new": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                },
+                "parameters_localized": {
+                  " ": "真",
+                  "__createSolid": "假",
+                  "__createMesh": "真",
+                  "__createPolygon": "假"
+                }
+              },
+              "records": {
+                "NNA_IfcBuildingElementProxy": {
+                  "IFC_UUID": "{F7D3C1BA-D292-11F1-BF27-010101010000}",
+                  "instanceID": "10743",
+                  "prm0_name": "GlobalId",
+                  "prm0_type": "16391",
+                  "prm0_value": "",
+                  "prm1_name": "OwnerHistory",
+                  "prm1_type": "16385",
+                  "prm1_value": "0",
+                  "prm2_name": "Name",
+                  "prm2_type": "16391",
+                  "prm2_value": "",
+                  "prm3_name": "Description",
+                  "prm3_type": "16391",
+                  "prm3_value": "",
+                  "prm4_name": "ObjectType",
+                  "prm4_type": "16391",
+                  "prm4_value": "",
+                  "prm5_name": "ObjectPlacement",
+                  "prm5_type": "16385",
+                  "prm5_value": "0",
+                  "prm6_name": "Representation",
+                  "prm6_type": "16385",
+                  "prm6_value": "0",
+                  "prm7_name": "Tag",
+                  "prm7_type": "16391",
+                  "prm7_value": "",
+                  "prm8_name": "CompositionType",
+                  "prm8_type": "16392",
+                  "prm8_value": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "exported_at": "2026-12-04T16:06:51"
+}

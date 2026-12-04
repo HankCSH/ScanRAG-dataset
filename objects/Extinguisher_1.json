@@ -1,0 +1,19 @@
+{
+  "id": "Extinguisher_1",
+  "class": "Extinguisher",
+  "name": "YNX-2.5",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_1.ply",
+  "obj": "https://www.bimobject.com/en/yamatoprotec/product/ynx-2_5",
+  "semantics": "https://www.bimobject.com/en/yamatoprotec/product/ynx-2_5",
+  "gt_matches": [
+    "Extinguisher_2",
+    "Extinguisher_8"
+  ],
+  "match_group": "Extinguisher_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_1"
+  }
+}

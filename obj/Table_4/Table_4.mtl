@@ -1,0 +1,12 @@
+newmtl Material_1
+Kd 0.556863 0.380392 0.27451
+d 1
+
+newmtl Material_2
+Kd 0.501961 0.501961 0.501961
+d 1
+
+newmtl Material_3
+Kd 1 0.984314 0.960784
+d 1
+

@@ -1,0 +1,19 @@
+{
+  "id": "Toilet_6",
+  "class": "Toilet",
+  "name": "Toto Urinal UT447E",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_6.ply",
+  "obj": "obj/Toilet_6/Toilet_6.obj",
+  "semantics": "semantics/Toilet_6.json",
+  "gt_matches": [
+    "Toilet_4",
+    "Toilet_5"
+  ],
+  "match_group": "Toilet_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_6"
+  }
+}

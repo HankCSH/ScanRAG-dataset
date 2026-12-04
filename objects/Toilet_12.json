@@ -1,0 +1,20 @@
+{
+  "id": "Toilet_12",
+  "class": "Toilet",
+  "name": "American Standard Toilet 2002.014",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_12.ply",
+  "obj": "obj/Toilet_12/Toilet_12.obj",
+  "semantics": "semantics/Toilet_12.json",
+  "gt_matches": [
+    "Toilet_13",
+    "Toilet_14",
+    "Toilet_15"
+  ],
+  "match_group": "Toilet_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_12"
+  }
+}

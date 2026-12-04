@@ -1,0 +1,17 @@
+newmtl Material_1
+Kd 0.501961 0.501961 0.501961
+d 1
+
+newmtl Material_2
+Kd 1 1 1
+d 1
+
+newmtl Material_3
+Kd 0.811765 0.4 0.152941
+d 1
+
+newmtl Material_4
+Kd 1 1 1
+d 1
+map_Kd 纹理_597.png
+

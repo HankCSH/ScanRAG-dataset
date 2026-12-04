@@ -1,0 +1,18 @@
+{
+  "id": "Door_11",
+  "class": "Door",
+  "name": "不等邊配對法門",
+  "size": "寬度1350",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_11.ply",
+  "obj": "obj/Door_11/Door_11.obj",
+  "semantics": "semantics/Door_11.json",
+  "gt_matches": [
+    "Door_12"
+  ],
+  "match_group": "Door_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_11"
+  }
+}

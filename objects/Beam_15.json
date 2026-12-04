@@ -1,0 +1,16 @@
+{
+  "id": "Beam_15",
+  "class": "Beam",
+  "name": "I-混凝土結構梁",
+  "size": "梯形-混凝土 450 (主要寬度，主要深度600)",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_15.ply",
+  "obj": "obj/Beam_15/Beam_15.obj",
+  "semantics": "semantics/Beam_15.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_15"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Chair_15",
+  "class": "Chair",
+  "name": "Furniture_Office Chairs_KOKUYO_Mondeno",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Chair_15.ply",
+  "obj": "https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_mondeno",
+  "semantics": "https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_mondeno",
+  "gt_matches": [
+    "Chair_16"
+  ],
+  "match_group": "Chair_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_15"
+  }
+}

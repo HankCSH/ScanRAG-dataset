@@ -1,0 +1,19 @@
+{
+  "id": "Chair_6",
+  "class": "Chair",
+  "name": "Furn Livinf- Chair 07",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_6.ply",
+  "obj": "obj/Chair_6/Chair_6.obj",
+  "semantics": "semantics/Chair_6.json",
+  "gt_matches": [
+    "Chair_5",
+    "Chair_7"
+  ],
+  "match_group": "Chair_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_6"
+  }
+}

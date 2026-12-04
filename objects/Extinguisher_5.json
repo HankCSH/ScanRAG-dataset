@@ -1,0 +1,18 @@
+{
+  "id": "Extinguisher_5",
+  "class": "Extinguisher",
+  "name": "Fire-Products_Protection_Cea-Estintori_PD9ES",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_5.ply",
+  "obj": "https://www.bimobject.com/en/cea-estintori/product/PD9ES",
+  "semantics": "https://www.bimobject.com/en/cea-estintori/product/PD9ES",
+  "gt_matches": [
+    "Extinguisher_3"
+  ],
+  "match_group": "Extinguisher_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_5"
+  }
+}

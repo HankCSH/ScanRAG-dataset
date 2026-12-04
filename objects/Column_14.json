@@ -1,0 +1,18 @@
+{
+  "id": "Column_14",
+  "class": "Column",
+  "name": "弧形元素平房方圓柱",
+  "size": "高3000",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_14.ply",
+  "obj": "obj/Column_14/Column_14.obj",
+  "semantics": "semantics/Column_14.json",
+  "gt_matches": [
+    "Column_15"
+  ],
+  "match_group": "Column_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_14"
+  }
+}

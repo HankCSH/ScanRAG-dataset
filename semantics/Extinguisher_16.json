@@ -1,0 +1,60 @@
+{
+  "object_id": "Extinguisher_16",
+  "category": "Extinguisher",
+  "category_folder": "7_Extinguisher",
+  "source_file": "Extinguisher_editor.vwx",
+  "style": "",
+  "summary": {
+    "symbol_name": "Equip Fire Extinguisher 4in",
+    "plugin": "沿路径拉伸",
+    "比例": "Uniform",
+    "系数": "1",
+    "锁定侧平面": "假",
+    "固定轮廓": "No"
+  },
+  "uuid": "d3a4428c-e68a-457a-ac09-15421e06f348",
+  "class": "消防安全-主",
+  "layer": "设计图层-1",
+  "geometry": {
+    "units": "mm",
+    "height": 107.94999999999982,
+    "width": 210.7952493480043,
+    "depth": 379.3446542366588,
+    "center_3d": [
+      12016.10772187155,
+      2900.000000000001,
+      189.6723271183294
+    ]
+  },
+  "type_code": 15,
+  "type_name": "Symbol",
+  "vw_name": "none",
+  "symbol_name": "Equip Fire Extinguisher 4in",
+  "symbol_definition": {
+    "symbol_name": "Equip Fire Extinguisher 4in",
+    "contents": [
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Extrude Along Path",
+          "plugin_localized": "沿路径拉伸",
+          "style": "",
+          "parameters": {
+            "Scale": "Uniform",
+            "Factor": "1",
+            "Lock Profile Plane": "假",
+            "Fix Profile": "No"
+          },
+          "parameters_localized": {
+            "比例": "Uniform",
+            "系数": "1",
+            "锁定侧平面": "假",
+            "固定轮廓": "No"
+          }
+        }
+      }
+    ]
+  },
+  "exported_at": "2026-12-04T16:22:02"
+}

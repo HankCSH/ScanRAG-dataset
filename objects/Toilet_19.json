@@ -1,0 +1,18 @@
+{
+  "id": "Toilet_19",
+  "class": "Toilet",
+  "name": "Kohler Toilet K-4302-L",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_19.ply",
+  "obj": "obj/Toilet_19/Toilet_19.obj",
+  "semantics": "semantics/Toilet_19.json",
+  "gt_matches": [
+    "Toilet_18"
+  ],
+  "match_group": "Toilet_G8",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_19"
+  }
+}

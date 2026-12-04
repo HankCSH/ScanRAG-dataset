@@ -1,0 +1,10 @@
+newmtl Material_1
+Kd 1 1 1
+d 0.1
+map_Kd 纹理_302.png
+
+newmtl Material_2
+Kd 1 1 1
+d 1
+map_Kd 纹理_309.png
+

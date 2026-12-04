@@ -1,0 +1,18 @@
+{
+  "id": "Table_13",
+  "class": "Table",
+  "name": "Naughtone Trace Table Large Circle TRA-1200",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_13.ply",
+  "obj": "obj/Table_13/Table_13.obj",
+  "semantics": "semantics/Table_13.json",
+  "gt_matches": [
+    "Table_12"
+  ],
+  "match_group": "Table_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_13"
+  }
+}

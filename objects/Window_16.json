@@ -1,0 +1,18 @@
+{
+  "id": "Window_16",
+  "class": "Window",
+  "name": "三重推拉窗",
+  "size": "寬1200,高900",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_16.ply",
+  "obj": "obj/Window_16/Window_16.obj",
+  "semantics": "semantics/Window_16.json",
+  "gt_matches": [
+    "Window_15"
+  ],
+  "match_group": "Window_G8",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_16"
+  }
+}

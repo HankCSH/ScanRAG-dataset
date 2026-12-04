@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+
+    <scannerSettings
+        id="profile1"
+        active="true"
+        pulseFreq_hz="100000"
+        scanAngle_deg="50.0" />
+
+    <survey
+        defaultScannerSettings="profile1"
+        name="BIM_Retrieval_Embedding"
+        scene="../scenes/BIM_Retrieval_PCD.xml#BIM_Retrieval_PCD"
+        platform="../platforms.xml#tripod"
+        scanner="../scanners_tls.xml#riegl_vz400">
+
+        <!-- 0° -->
+        <leg>
+            <platformSettings x="0.00" y="3.50" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 30° -->
+        <leg>
+            <platformSettings x="1.75" y="3.03" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 45° -->
+        <leg>
+            <platformSettings x="2.47" y="2.47" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 60° -->
+        <leg>
+            <platformSettings x="3.03" y="1.75" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 120° -->
+        <leg>
+            <platformSettings x="3.03" y="-1.75" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 135° -->
+        <leg>
+            <platformSettings x="2.47" y="-2.47" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 150° -->
+        <leg>
+            <platformSettings x="1.75" y="-3.03" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 180° -->
+        <leg>
+            <platformSettings x="0.00" y="-3.50" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 210° -->
+        <leg>
+            <platformSettings x="-1.75" y="-3.03" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 225° -->
+        <leg>
+            <platformSettings x="-2.47" y="-2.47" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 240° -->
+        <leg>
+            <platformSettings x="-3.03" y="-1.75" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 300° -->
+        <leg>
+            <platformSettings x="-3.03" y="1.75" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 315° -->
+        <leg>
+            <platformSettings x="-2.47" y="2.47" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+        <!-- 330° -->
+        <leg>
+            <platformSettings x="-1.75" y="3.03" z="1.5" onGround="false" />
+            <scannerSettings template="profile1"
+                verticalAngleMin_deg="-90"
+                verticalAngleMax_deg="90"
+                headRotateStart_deg="0"
+                headRotateStop_deg="360"
+                trajectoryTimeInterval_s="1.0"
+                verticalResolution_deg="0.2"
+                horizontalResolution_deg="0.2" />
+        </leg>
+
+    </survey>
+</document>

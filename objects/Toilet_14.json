@@ -1,0 +1,20 @@
+{
+  "id": "Toilet_14",
+  "class": "Toilet",
+  "name": "Toto Toilet Eco Drake CST744E",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_14.ply",
+  "obj": "obj/Toilet_14/Toilet_14.obj",
+  "semantics": "semantics/Toilet_14.json",
+  "gt_matches": [
+    "Toilet_12",
+    "Toilet_13",
+    "Toilet_15"
+  ],
+  "match_group": "Toilet_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_14"
+  }
+}

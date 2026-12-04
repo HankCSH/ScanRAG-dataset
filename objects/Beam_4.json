@@ -1,0 +1,18 @@
+{
+  "id": "Beam_4",
+  "class": "Beam",
+  "name": "I-鋼結構梁 通道",
+  "size": "MC12x50",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_4.ply",
+  "obj": "obj/Beam_4/Beam_4.obj",
+  "semantics": "semantics/Beam_4.json",
+  "gt_matches": [
+    "Beam_3"
+  ],
+  "match_group": "Beam_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_4"
+  }
+}

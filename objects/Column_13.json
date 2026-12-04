@@ -1,0 +1,18 @@
+{
+  "id": "Column_13",
+  "class": "Column",
+  "name": "弧形元素雕痕圓柱",
+  "size": "高3000",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_13.ply",
+  "obj": "obj/Column_13/Column_13.obj",
+  "semantics": "semantics/Column_13.json",
+  "gt_matches": [
+    "Column_12"
+  ],
+  "match_group": "Column_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_13"
+  }
+}

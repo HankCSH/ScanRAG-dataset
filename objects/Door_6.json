@@ -1,0 +1,16 @@
+{
+  "id": "Door_6",
+  "class": "Door",
+  "name": "Andersen住宅入口門",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_6.ply",
+  "obj": "obj/Door_6/Door_6.obj",
+  "semantics": "semantics/Door_6.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_6"
+  }
+}

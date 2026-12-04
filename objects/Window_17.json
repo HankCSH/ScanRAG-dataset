@@ -1,0 +1,19 @@
+{
+  "id": "Window_17",
+  "class": "Window",
+  "name": "Window-Double_Hung-Marvin-Cottage_Style-Ultimate_Wood",
+  "size": "",
+  "source_library": "NBS",
+  "pcd": "pcd/Window_17.ply",
+  "obj": "obj/Window_17/Window_17.obj",
+  "semantics": "semantics/Window_17.json",
+  "gt_matches": [
+    "Window_3",
+    "Window_4"
+  ],
+  "match_group": "Window_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_17"
+  }
+}

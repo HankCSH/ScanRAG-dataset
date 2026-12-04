@@ -1,0 +1,19 @@
+{
+  "id": "Chair_3",
+  "class": "Chair",
+  "name": "Furn Dinning- CB Pullman Leather Chair",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_3.ply",
+  "obj": "obj/Chair_3/Chair_3.obj",
+  "semantics": "semantics/Chair_3.json",
+  "gt_matches": [
+    "Chair_0",
+    "Chair_4"
+  ],
+  "match_group": "Chair_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_3"
+  }
+}

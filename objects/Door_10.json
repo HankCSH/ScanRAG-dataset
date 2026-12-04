@@ -1,0 +1,16 @@
+{
+  "id": "Door_10",
+  "class": "Door",
+  "name": "2P 板條式百葉門",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_10.ply",
+  "obj": "obj/Door_10/Door_10.obj",
+  "semantics": "semantics/Door_10.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_10"
+  }
+}

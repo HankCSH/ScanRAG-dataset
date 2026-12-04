@@ -1,0 +1,18 @@
+{
+  "id": "Chair_14",
+  "class": "Chair",
+  "name": "Furniture_Office Chairs_KOKUYO_Elise Executive Chair",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Chair_14.ply",
+  "obj": "https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_elise_executive_chair",
+  "semantics": "https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_elise_executive_chair",
+  "gt_matches": [
+    "Chair_17"
+  ],
+  "match_group": "Chair_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_14"
+  }
+}

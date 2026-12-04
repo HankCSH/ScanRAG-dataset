@@ -1,0 +1,19 @@
+{
+  "id": "Window_4",
+  "class": "Window",
+  "name": "雙懸窗",
+  "size": "寬950,高1500",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_4.ply",
+  "obj": "obj/Window_4/Window_4.obj",
+  "semantics": "semantics/Window_4.json",
+  "gt_matches": [
+    "Window_3",
+    "Window_17"
+  ],
+  "match_group": "Window_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Door_4",
+  "class": "Door",
+  "name": "雙實交門（英國傳統型）",
+  "size": "寬度910",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_4.ply",
+  "obj": "obj/Door_4/Door_4.obj",
+  "semantics": "semantics/Door_4.json",
+  "gt_matches": [
+    "Door_5"
+  ],
+  "match_group": "Door_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_4"
+  }
+}

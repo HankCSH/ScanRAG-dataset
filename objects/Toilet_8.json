@@ -1,0 +1,18 @@
+{
+  "id": "Toilet_8",
+  "class": "Toilet",
+  "name": "Sanitary Fixture Urinal Floor Mount",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_8.ply",
+  "obj": "obj/Toilet_8/Toilet_8.obj",
+  "semantics": "semantics/Toilet_8.json",
+  "gt_matches": [
+    "Toilet_9"
+  ],
+  "match_group": "Toilet_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_8"
+  }
+}

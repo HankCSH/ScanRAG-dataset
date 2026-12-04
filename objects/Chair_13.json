@@ -1,0 +1,18 @@
+{
+  "id": "Chair_13",
+  "class": "Chair",
+  "name": "Furn Office Chair-High back",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_13.ply",
+  "obj": "obj/Chair_13/Chair_13.obj",
+  "semantics": "semantics/Chair_13.json",
+  "gt_matches": [
+    "Chair_11"
+  ],
+  "match_group": "Chair_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_13"
+  }
+}

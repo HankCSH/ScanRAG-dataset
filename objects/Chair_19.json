@@ -1,0 +1,16 @@
+{
+  "id": "Chair_19",
+  "class": "Chair",
+  "name": "Rockworth_Collaborative Chair_MEDA LOUNGE CHAIR",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Chair_19.ply",
+  "obj": "https://www.bimobject.com/en/rockworth/product/rockworth_meda_lounge_chair",
+  "semantics": "https://www.bimobject.com/en/rockworth/product/rockworth_meda_lounge_chair",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_19"
+  }
+}

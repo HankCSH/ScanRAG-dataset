@@ -1,0 +1,18 @@
+{
+  "id": "Table_9",
+  "class": "Table",
+  "name": "Furn Office Fldg Tablg-32x96",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_9.ply",
+  "obj": "obj/Table_9/Table_9.obj",
+  "semantics": "semantics/Table_9.json",
+  "gt_matches": [
+    "Table_8"
+  ],
+  "match_group": "Table_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_9"
+  }
+}

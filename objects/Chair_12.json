@@ -1,0 +1,18 @@
+{
+  "id": "Chair_12",
+  "class": "Chair",
+  "name": "Furn Office Chair with Arms",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_12.ply",
+  "obj": "obj/Chair_12/Chair_12.obj",
+  "semantics": "semantics/Chair_12.json",
+  "gt_matches": [
+    "Chair_9"
+  ],
+  "match_group": "Chair_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_12"
+  }
+}

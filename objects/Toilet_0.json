@@ -1,0 +1,19 @@
+{
+  "id": "Toilet_0",
+  "class": "Toilet",
+  "name": "Armitage Shanks Urinal S6118(01)",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_0.ply",
+  "obj": "obj/Toilet_0/Toilet_0.obj",
+  "semantics": "semantics/Toilet_0.json",
+  "gt_matches": [
+    "Toilet_1",
+    "Toilet_2"
+  ],
+  "match_group": "Toilet_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "Door_8",
+  "class": "Door",
+  "name": "帶側燈的入口門",
+  "size": "寬度1852",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_8.ply",
+  "obj": "obj/Door_8/Door_8.obj",
+  "semantics": "semantics/Door_8.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_8"
+  }
+}

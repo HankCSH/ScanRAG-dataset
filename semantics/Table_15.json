@@ -1,0 +1,97 @@
+{
+  "object_id": "Table_15",
+  "category": "Table",
+  "category_folder": "5_Table",
+  "source_file": "Table_editor.vwx",
+  "style": "家具桌 RP 750 x 1500毫米",
+  "summary": {
+    "樣式": "家具桌 RP 750 x 1500毫米",
+    "plugin": "书桌",
+    "配置": "Right Ped",
+    "抽屉类型": "box/box/box",
+    "书桌高度": "7.365999999999999e02",
+    "顶部厚度": "3.809999999999999e01",
+    "顶部宽度": "1.5e03",
+    "顶部深度": "7.5e02",
+    "前悬垂": "7.619999999999999e01",
+    "侧面悬垂": "5.08e01",
+    "支架高度": "7.619999999999999e01",
+    "适度间隙": "1.524e02",
+    "返回高度": "6.604e02",
+    "返回宽度": "1.2192e03",
+    "返回深度": "4.064e02",
+    "桌面表面处理": "无",
+    "侧面表面处理": "无",
+    "支架表面处理": "无",
+    "把手表面处理": "无",
+    "IFC_UUID": "{D93E888B-D435-11F1-BF27-010101010000}",
+    "instanceID": "26034"
+  },
+  "uuid": "fc80aa73-9e03-4498-9c87-289af7b40cf8",
+  "class": "家具-主要",
+  "layer": "设计图层-1",
+  "geometry": {
+    "units": "mm",
+    "height": 775.4,
+    "width": 1500.0,
+    "depth": 736.5999999999999,
+    "center_3d": [
+      25572.089632857176,
+      -12.699999999999989,
+      368.29999999999995
+    ]
+  },
+  "type_code": 86,
+  "type_name": "Plug-in Object",
+  "vw_name": "none",
+  "plugin_object": {
+    "plugin": "Desk",
+    "plugin_localized": "书桌",
+    "style": "家具桌 RP 750 x 1500毫米",
+    "parameters": {
+      "Config": "Right Ped",
+      "Drawer Style": "box/box/box",
+      "Desk Height": "7.365999999999999e02",
+      "Top Thickness": "3.809999999999999e01",
+      "Top Width": "1.5e03",
+      "Top Depth": "7.5e02",
+      "Front Overhang": "7.619999999999999e01",
+      "Side Overhang": "5.08e01",
+      "Leg Height": "7.619999999999999e01",
+      "Modesty Clearance": "1.524e02",
+      "Return Height": "6.604e02",
+      "Return Width": "1.2192e03",
+      "Return Depth": "4.064e02",
+      "Desktop Finish": "无",
+      "Side Finish": "无",
+      "Leg Finish": "无",
+      "Handle Finish": "无"
+    },
+    "parameters_localized": {
+      "配置": "Right Ped",
+      "抽屉类型": "box/box/box",
+      "书桌高度": "7.365999999999999e02",
+      "顶部厚度": "3.809999999999999e01",
+      "顶部宽度": "1.5e03",
+      "顶部深度": "7.5e02",
+      "前悬垂": "7.619999999999999e01",
+      "侧面悬垂": "5.08e01",
+      "支架高度": "7.619999999999999e01",
+      "适度间隙": "1.524e02",
+      "返回高度": "6.604e02",
+      "返回宽度": "1.2192e03",
+      "返回深度": "4.064e02",
+      "桌面表面处理": "无",
+      "侧面表面处理": "无",
+      "支架表面处理": "无",
+      "把手表面处理": "无"
+    }
+  },
+  "records": {
+    "NNA_TIfcFurnishingElement": {
+      "IFC_UUID": "{D93E888B-D435-11F1-BF27-010101010000}",
+      "instanceID": "26034"
+    }
+  },
+  "exported_at": "2026-12-04T16:15:24"
+}

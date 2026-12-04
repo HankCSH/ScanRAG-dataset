@@ -1,0 +1,16 @@
+{
+  "id": "Door_7",
+  "class": "Door",
+  "name": "2P Z型葉片百葉門",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_7.ply",
+  "obj": "obj/Door_7/Door_7.obj",
+  "semantics": "semantics/Door_7.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_7"
+  }
+}

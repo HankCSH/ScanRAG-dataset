@@ -1,0 +1,19 @@
+{
+  "id": "Column_9",
+  "class": "Column",
+  "name": "弧形元素蘑菇圓柱",
+  "size": "高3250",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_9.ply",
+  "obj": "obj/Column_9/Column_9.obj",
+  "semantics": "semantics/Column_9.json",
+  "gt_matches": [
+    "Column_10",
+    "Column_11"
+  ],
+  "match_group": "Column_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_9"
+  }
+}

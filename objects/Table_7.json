@@ -1,0 +1,18 @@
+{
+  "id": "Table_7",
+  "class": "Table",
+  "name": "Furn Living-Side Table 07",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_7.ply",
+  "obj": "obj/Table_7/Table_7.obj",
+  "semantics": "semantics/Table_7.json",
+  "gt_matches": [
+    "Table_3"
+  ],
+  "match_group": "Table_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_7"
+  }
+}

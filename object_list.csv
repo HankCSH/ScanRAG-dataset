@@ -1,0 +1,161 @@
+id,class,name,size,source_library,pcd,obj,semantics,match_group
+Beam_0,Beam,I-鋼結構梁 寬凸緣,W12x30,Vectorworks,pcd/Beam_0.ply,obj/Beam_0/Beam_0.obj,semantics/Beam_0.json,Beam_G1
+Beam_1,Beam,I-鋼結構梁 寬凸緣,W12x87,Vectorworks,pcd/Beam_1.ply,obj/Beam_1/Beam_1.obj,semantics/Beam_1.json,Beam_G1
+Beam_2,Beam,I-鋼結構梁 寬凸緣,W18x40,Vectorworks,pcd/Beam_2.ply,obj/Beam_2/Beam_2.obj,semantics/Beam_2.json,Beam_G1
+Beam_3,Beam,I-鋼結構梁 通道,C12x30,Vectorworks,pcd/Beam_3.ply,obj/Beam_3/Beam_3.obj,semantics/Beam_3.json,Beam_G2
+Beam_4,Beam,I-鋼結構梁 通道,MC12x50,Vectorworks,pcd/Beam_4.ply,obj/Beam_4/Beam_4.obj,semantics/Beam_4.json,Beam_G2
+Beam_5,Beam,I-鋼結構梁 角度,L8x8x1.125,Vectorworks,pcd/Beam_5.ply,obj/Beam_5/Beam_5.obj,semantics/Beam_5.json,Beam_G3
+Beam_6,Beam,I-鋼結構梁 角度,L6x6x0.5,Vectorworks,pcd/Beam_6.ply,obj/Beam_6/Beam_6.obj,semantics/Beam_6.json,Beam_G3
+Beam_7,Beam,I-鋼結構梁 Z-剖面,Z80,Vectorworks,pcd/Beam_7.ply,obj/Beam_7/Beam_7.obj,semantics/Beam_7.json,Beam_G4
+Beam_8,Beam,I-鋼結構梁 Z-剖面,Z200,Vectorworks,pcd/Beam_8.ply,obj/Beam_8/Beam_8.obj,semantics/Beam_8.json,Beam_G4
+Beam_9,Beam,I-鋼結構梁 T型,WT12x34,Vectorworks,pcd/Beam_9.ply,obj/Beam_9/Beam_9.obj,semantics/Beam_9.json,Beam_G5
+Beam_10,Beam,I-鋼結構梁 T型,WT18x80,Vectorworks,pcd/Beam_10.ply,obj/Beam_10/Beam_10.obj,semantics/Beam_10.json,Beam_G5
+Beam_11,Beam,I-混凝土結構梁 I-混凝土,300 (主要寬度),Vectorworks,pcd/Beam_11.ply,obj/Beam_11/Beam_11.obj,semantics/Beam_11.json,Beam_G6
+Beam_12,Beam,I-混凝土結構梁 I-混凝土,450 (主要寬度),Vectorworks,pcd/Beam_12.ply,obj/Beam_12/Beam_12.obj,semantics/Beam_12.json,Beam_G6
+Beam_13,Beam,I-混凝土結構梁 T-混凝土,300 (主要寬度，主要深度600),Vectorworks,pcd/Beam_13.ply,obj/Beam_13/Beam_13.obj,semantics/Beam_13.json,Beam_G7
+Beam_14,Beam,I-混凝土結構梁 T-混凝土,450 (主要寬度，主要深度600),Vectorworks,pcd/Beam_14.ply,obj/Beam_14/Beam_14.obj,semantics/Beam_14.json,Beam_G7
+Beam_15,Beam,I-混凝土結構梁,梯形-混凝土 450 (主要寬度，主要深度600),Vectorworks,pcd/Beam_15.ply,obj/Beam_15/Beam_15.obj,semantics/Beam_15.json,
+Beam_16,Beam,I-混凝土結構梁,矩形-混凝土 450 (主要寬度，主要深度600),Vectorworks,pcd/Beam_16.ply,obj/Beam_16/Beam_16.obj,semantics/Beam_16.json,Beam_G8
+Beam_17,Beam,I-混凝土結構梁,矩形-混凝土 600 (主要寬度，主要深度600),Vectorworks,pcd/Beam_17.ply,obj/Beam_17/Beam_17.obj,semantics/Beam_17.json,Beam_G8
+Beam_18,Beam,I-鋼結構梁 寬凸緣,W44x335,Vectorworks,pcd/Beam_18.ply,obj/Beam_18/Beam_18.obj,semantics/Beam_18.json,Beam_G1
+Beam_19,Beam,I-鋼結構梁 T型,WT22x167.5,Vectorworks,pcd/Beam_19.ply,obj/Beam_19/Beam_19.obj,semantics/Beam_19.json,Beam_G5
+Column_0,Column,弧形元素簡式方圓柱,高3000,Vectorworks,pcd/Column_0.ply,obj/Column_0/Column_0.obj,semantics/Column_0.json,
+Column_1,Column,弧形元素底蓋方圓柱,高3000,Vectorworks,pcd/Column_1.ply,obj/Column_1/Column_1.obj,semantics/Column_1.json,Column_G1
+Column_2,Column,弧形元素底蓋方圓柱,高2700,Vectorworks,pcd/Column_2.ply,obj/Column_2/Column_2.obj,semantics/Column_2.json,Column_G1
+Column_3,Column,弧形元素底蓋方圓柱,高3300,Vectorworks,pcd/Column_3.ply,obj/Column_3/Column_3.obj,semantics/Column_3.json,Column_G1
+Column_4,Column,弧形元素方粗琢方圓柱,高3300,Vectorworks,pcd/Column_4.ply,obj/Column_4/Column_4.obj,semantics/Column_4.json,Column_G2
+Column_5,Column,弧形元素方粗琢方圓柱,高2800,Vectorworks,pcd/Column_5.ply,obj/Column_5/Column_5.obj,semantics/Column_5.json,Column_G2
+Column_6,Column,弧形元素底蓋圓柱,高3000,Vectorworks,pcd/Column_6.ply,obj/Column_6/Column_6.obj,semantics/Column_6.json,Column_G3
+Column_7,Column,弧形元素底蓋圓柱,高2700,Vectorworks,pcd/Column_7.ply,obj/Column_7/Column_7.obj,semantics/Column_7.json,Column_G3
+Column_8,Column,弧形元素底蓋圓柱,高3250,Vectorworks,pcd/Column_8.ply,obj/Column_8/Column_8.obj,semantics/Column_8.json,Column_G3
+Column_9,Column,弧形元素蘑菇圓柱,高3250,Vectorworks,pcd/Column_9.ply,obj/Column_9/Column_9.obj,semantics/Column_9.json,Column_G4
+Column_10,Column,弧形元素蘑菇圓柱,高3000,Vectorworks,pcd/Column_10.ply,obj/Column_10/Column_10.obj,semantics/Column_10.json,Column_G4
+Column_11,Column,弧形元素蘑菇圓柱,高2700,Vectorworks,pcd/Column_11.ply,obj/Column_11/Column_11.obj,semantics/Column_11.json,Column_G4
+Column_12,Column,弧形元素雕痕圓柱,高2800,Vectorworks,pcd/Column_12.ply,obj/Column_12/Column_12.obj,semantics/Column_12.json,Column_G5
+Column_13,Column,弧形元素雕痕圓柱,高3000,Vectorworks,pcd/Column_13.ply,obj/Column_13/Column_13.obj,semantics/Column_13.json,Column_G5
+Column_14,Column,弧形元素平房方圓柱,高3000,Vectorworks,pcd/Column_14.ply,obj/Column_14/Column_14.obj,semantics/Column_14.json,Column_G6
+Column_15,Column,弧形元素平房方圓柱,高3300,Vectorworks,pcd/Column_15.ply,obj/Column_15/Column_15.obj,semantics/Column_15.json,Column_G6
+Column_16,Column,弧形元素多利安式圓柱,高3300,Vectorworks,pcd/Column_16.ply,obj/Column_16/Column_16.obj,semantics/Column_16.json,Column_G7
+Column_17,Column,弧形元素多利安式圓柱,高3000,Vectorworks,pcd/Column_17.ply,obj/Column_17/Column_17.obj,semantics/Column_17.json,Column_G7
+Column_18,Column,弧形元素科林斯式圓柱,高3000,Vectorworks,pcd/Column_18.ply,obj/Column_18/Column_18.obj,semantics/Column_18.json,Column_G8
+Column_19,Column,弧形元素科林斯式圓柱,高3250,Vectorworks,pcd/Column_19.ply,obj/Column_19/Column_19.obj,semantics/Column_19.json,Column_G8
+Door_0,Door,不等邊配對雙出口彈簧門,寬度910,Vectorworks,pcd/Door_0.ply,obj/Door_0/Door_0.obj,semantics/Door_0.json,Door_G1
+Door_1,Door,不等邊配對雙出口彈簧門,寬度1250,Vectorworks,pcd/Door_1.ply,obj/Door_1/Door_1.obj,semantics/Door_1.json,Door_G1
+Door_2,Door,帶玻璃面板的門,寬度910,Vectorworks,pcd/Door_2.ply,obj/Door_2/Door_2.obj,semantics/Door_2.json,Door_G2
+Door_3,Door,帶玻璃面板的門,寬度750,Vectorworks,pcd/Door_3.ply,obj/Door_3/Door_3.obj,semantics/Door_3.json,Door_G2
+Door_4,Door,雙實交門（英國傳統型）,寬度910,Vectorworks,pcd/Door_4.ply,obj/Door_4/Door_4.obj,semantics/Door_4.json,Door_G3
+Door_5,Door,雙實交門（英國傳統型）,寬度1050,Vectorworks,pcd/Door_5.ply,obj/Door_5/Door_5.obj,semantics/Door_5.json,Door_G3
+Door_6,Door,Andersen住宅入口門,,Vectorworks,pcd/Door_6.ply,obj/Door_6/Door_6.obj,semantics/Door_6.json,
+Door_7,Door,2P Z型葉片百葉門,,Vectorworks,pcd/Door_7.ply,obj/Door_7/Door_7.obj,semantics/Door_7.json,
+Door_8,Door,帶側燈的入口門,寬度1852,Vectorworks,pcd/Door_8.ply,obj/Door_8/Door_8.obj,semantics/Door_8.json,
+Door_9,Door,帶視覺面板的門,寬度910,Vectorworks,pcd/Door_9.ply,obj/Door_9/Door_9.obj,semantics/Door_9.json,Door_G4
+Door_10,Door,2P 板條式百葉門,,Vectorworks,pcd/Door_10.ply,obj/Door_10/Door_10.obj,semantics/Door_10.json,
+Door_11,Door,不等邊配對法門,寬度1350,Vectorworks,pcd/Door_11.ply,obj/Door_11/Door_11.obj,semantics/Door_11.json,Door_G5
+Door_12,Door,不等邊配對法門,寬度1500,Vectorworks,pcd/Door_12.ply,obj/Door_12/Door_12.obj,semantics/Door_12.json,Door_G5
+Door_13,Door,BIMBox_DortekLtd_CompDoorLvs_RetailDoubleCrashDoor,1450mmx2440mm,NBS,pcd/Door_13.ply,obj/Door_13/Door_13.obj,semantics/Door_13.json,Door_G6
+Door_14,Door,BIMBox_DortekLtd_CompDoorLvs_RetailDoubleCrashDoor,2050mmx2440mm,NBS,pcd/Door_14.ply,obj/Door_14/Door_14.obj,semantics/Door_14.json,Door_G6
+Door_15,Door,BIMBox_DortekLtd_CompDoorLvs_RetailHingedSingleDoor,825mmx2040mm,NBS,pcd/Door_15.ply,obj/Door_15/Door_15.obj,semantics/Door_15.json,Door_G4
+Door_16,Door,BIMBox_DortekLtd_CompDoorLvs_RetailHingedSingleDoorDoubleAction 825mmx2040mm,,NBS,pcd/Door_16.ply,obj/Door_16/Door_16.obj,semantics/Door_16.json,Door_G4
+Door_17,Door,BIMBox_DortekLtd_CompDrsts_HygienicGRP-60MinFRPair,1050mmx2040mm,NBS,pcd/Door_17.ply,obj/Door_17/Door_17.obj,semantics/Door_17.json,Door_G7
+Door_18,Door,BIMBox_DortekLtd_CompDrsts_HygienicGRP-60MinFRPair,1850mmx2040mm,NBS,pcd/Door_18.ply,obj/Door_18/Door_18.obj,semantics/Door_18.json,Door_G7
+Door_19,Door,BIMBox_DortekLtd_CompDrsts_HygienicGRP-60MinFRSingle,864mmx2040mm,NBS,pcd/Door_19.ply,obj/Door_19/Door_19.obj,semantics/Door_19.json,Door_G4
+Window_0,Window,對開窗,"寬950,高950",Vectorworks,pcd/Window_0.ply,obj/Window_0/Window_0.obj,semantics/Window_0.json,Window_G1
+Window_1,Window,對開窗,"寬1250,高950",Vectorworks,pcd/Window_1.ply,obj/Window_1/Window_1.obj,semantics/Window_1.json,Window_G1
+Window_2,Window,對開窗,"寬1500,高1300",Vectorworks,pcd/Window_2.ply,obj/Window_2/Window_2.obj,semantics/Window_2.json,Window_G1
+Window_3,Window,雙懸窗,"寬950,高1300",Vectorworks,pcd/Window_3.ply,obj/Window_3/Window_3.obj,semantics/Window_3.json,Window_G2
+Window_4,Window,雙懸窗,"寬950,高1500",Vectorworks,pcd/Window_4.ply,obj/Window_4/Window_4.obj,semantics/Window_4.json,Window_G2
+Window_5,Window,圓形窗,寬950,Vectorworks,pcd/Window_5.ply,obj/Window_5/Window_5.obj,semantics/Window_5.json,Window_G3
+Window_6,Window,圓形窗,寬1200,Vectorworks,pcd/Window_6.ply,obj/Window_6/Window_6.obj,semantics/Window_6.json,Window_G3
+Window_7,Window,拱形雙懸窗,"寬950,高1300",Vectorworks,pcd/Window_7.ply,obj/Window_7/Window_7.obj,semantics/Window_7.json,Window_G4
+Window_8,Window,拱形雙懸窗,"寬950,高1500",Vectorworks,pcd/Window_8.ply,obj/Window_8/Window_8.obj,semantics/Window_8.json,Window_G4
+Window_9,Window,八角窗,寬950,Vectorworks,pcd/Window_9.ply,obj/Window_9/Window_9.obj,semantics/Window_9.json,Window_G5
+Window_10,Window,八角窗,寬1200,Vectorworks,pcd/Window_10.ply,obj/Window_10/Window_10.obj,semantics/Window_10.json,Window_G5
+Window_11,Window,雙懸掛窗2W,"寬1750,高1500",Vectorworks,pcd/Window_11.ply,obj/Window_11/Window_11.obj,semantics/Window_11.json,Window_G6
+Window_12,Window,雙懸掛窗2W,"寬1500,高1500",Vectorworks,pcd/Window_12.ply,obj/Window_12/Window_12.obj,semantics/Window_12.json,Window_G6
+Window_13,Window,窗上旋轉3W,"寬2500,高1500",Vectorworks,pcd/Window_13.ply,obj/Window_13/Window_13.obj,semantics/Window_13.json,Window_G7
+Window_14,Window,窗上旋轉3W,"寬2500,高1200",Vectorworks,pcd/Window_14.ply,obj/Window_14/Window_14.obj,semantics/Window_14.json,Window_G7
+Window_15,Window,三重推拉窗,"寬1500,高1200",Vectorworks,pcd/Window_15.ply,obj/Window_15/Window_15.obj,semantics/Window_15.json,Window_G8
+Window_16,Window,三重推拉窗,"寬1200,高900",Vectorworks,pcd/Window_16.ply,obj/Window_16/Window_16.obj,semantics/Window_16.json,Window_G8
+Window_17,Window,Window-Double_Hung-Marvin-Cottage_Style-Ultimate_Wood,,NBS,pcd/Window_17.ply,obj/Window_17/Window_17.obj,semantics/Window_17.json,Window_G2
+Window_18,Window,Windows_S9000_GEALAN_Turn&Tilt_Window_Sublight_Fixed_Window,,NBS,pcd/Window_18.ply,obj/Window_18/Window_18.obj,semantics/Window_18.json,Window_G6
+Window_19,Window,Window-Pivot-Marvin-Full_Ellipse_RT28-Ultimate,,NBS,pcd/Window_19.ply,obj/Window_19/Window_19.obj,semantics/Window_19.json,Window_G3
+Chair_0,Chair,Furn-Bar Stool 01,,Vectorworks,pcd/Chair_0.ply,obj/Chair_0/Chair_0.obj,semantics/Chair_0.json,Chair_G1
+Chair_1,Chair,Furn-Bar Stool 02,,Vectorworks,pcd/Chair_1.ply,obj/Chair_1/Chair_1.obj,semantics/Chair_1.json,Chair_G2
+Chair_2,Chair,Furn-Bar Stool 03,,Vectorworks,pcd/Chair_2.ply,obj/Chair_2/Chair_2.obj,semantics/Chair_2.json,Chair_G2
+Chair_3,Chair,Furn Dinning- CB Pullman Leather Chair,,Vectorworks,pcd/Chair_3.ply,obj/Chair_3/Chair_3.obj,semantics/Chair_3.json,Chair_G1
+Chair_4,Chair,Furn Dinning- Chair 02,,Vectorworks,pcd/Chair_4.ply,obj/Chair_4/Chair_4.obj,semantics/Chair_4.json,Chair_G1
+Chair_5,Chair,Furn Livinf-CB Tux Chair,,Vectorworks,pcd/Chair_5.ply,obj/Chair_5/Chair_5.obj,semantics/Chair_5.json,Chair_G3
+Chair_6,Chair,Furn Livinf- Chair 07,,Vectorworks,pcd/Chair_6.ply,obj/Chair_6/Chair_6.obj,semantics/Chair_6.json,Chair_G3
+Chair_7,Chair,Furn Livinf- Chair 10,,Vectorworks,pcd/Chair_7.ply,obj/Chair_7/Chair_7.obj,semantics/Chair_7.json,Chair_G3
+Chair_8,Chair,Furn Office Chair Office Tall,,Vectorworks,pcd/Chair_8.ply,obj/Chair_8/Chair_8.obj,semantics/Chair_8.json,
+Chair_9,Chair,Furn Office Chair Rolling,,Vectorworks,pcd/Chair_9.ply,obj/Chair_9/Chair_9.obj,semantics/Chair_9.json,Chair_G4
+Chair_10,Chair,Furn Office Chair Swivel Ergonomic,,Vectorworks,pcd/Chair_10.ply,obj/Chair_10/Chair_10.obj,semantics/Chair_10.json,
+Chair_11,Chair,Furn Office Chair Wide Back,,Vectorworks,pcd/Chair_11.ply,obj/Chair_11/Chair_11.obj,semantics/Chair_11.json,Chair_G5
+Chair_12,Chair,Furn Office Chair with Arms,,Vectorworks,pcd/Chair_12.ply,obj/Chair_12/Chair_12.obj,semantics/Chair_12.json,Chair_G4
+Chair_13,Chair,Furn Office Chair-High back,,Vectorworks,pcd/Chair_13.ply,obj/Chair_13/Chair_13.obj,semantics/Chair_13.json,Chair_G5
+Chair_14,Chair,Furniture_Office Chairs_KOKUYO_Elise Executive Chair,,BIMobject,pcd/Chair_14.ply,https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_elise_executive_chair,https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_elise_executive_chair,Chair_G6
+Chair_15,Chair,Furniture_Office Chairs_KOKUYO_Mondeno,,BIMobject,pcd/Chair_15.ply,https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_mondeno,https://www.bimobject.com/en/kokuyo-th/product/furniture_office_chairs_kokuyo_mondeno,Chair_G7
+Chair_16,Chair,Furniture_Office-Chairs_9to5_Seating_Axis_2600,,BIMobject,pcd/Chair_16.ply,https://www.bimobject.com/en/9to5seating/product/chair_axis_2600,https://www.bimobject.com/en/9to5seating/product/chair_axis_2600,Chair_G7
+Chair_17,Chair,Furniture_Office-Chairs_9to5_Seating_Cosmo_Mesh_3260,,BIMobject,pcd/Chair_17.ply,https://www.bimobject.com/en/9to5seating/product/chair_cosmo_mesh_3260,https://www.bimobject.com/en/9to5seating/product/chair_cosmo_mesh_3260,Chair_G6
+Chair_18,Chair,Monarch Boardroom Chair,,BIMobject,pcd/Chair_18.ply,https://www.bimobject.com/en/jasonl/product/monarch-boardroom-chair-medium-back,https://www.bimobject.com/en/jasonl/product/monarch-boardroom-chair-medium-back,
+Chair_19,Chair,Rockworth_Collaborative Chair_MEDA LOUNGE CHAIR,,BIMobject,pcd/Chair_19.ply,https://www.bimobject.com/en/rockworth/product/rockworth_meda_lounge_chair,https://www.bimobject.com/en/rockworth/product/rockworth_meda_lounge_chair,
+Table_0,Table,Furn Living-PB Emmett Coffee Table,,Vectorworks,pcd/Table_0.ply,obj/Table_0/Table_0.obj,semantics/Table_0.json,Table_G1
+Table_1,Table,Furn Living-CB Parasons CoffeeTable Rectagle,,Vectorworks,pcd/Table_1.ply,obj/Table_1/Table_1.obj,semantics/Table_1.json,Table_G1
+Table_2,Table,Furn Living-CB Era Table Coffee Glass,,Vectorworks,pcd/Table_2.ply,obj/Table_2/Table_2.obj,semantics/Table_2.json,Table_G1
+Table_3,Table,Furn Living-Side Table 09,,Vectorworks,pcd/Table_3.ply,obj/Table_3/Table_3.obj,semantics/Table_3.json,Table_G2
+Table_4,Table,Kl Zig Table Rect,,Vectorworks,pcd/Table_4.ply,obj/Table_4/Table_4.obj,semantics/Table_4.json,Table_G3
+Table_5,Table,Ki Zig Table Poseur Height 1000mm D,,Vectorworks,pcd/Table_5.ply,obj/Table_5/Table_5.obj,semantics/Table_5.json,Table_G3
+Table_6,Table,Naughtone Dalby Table Bar Height DAL20BH,,Vectorworks,pcd/Table_6.ply,obj/Table_6/Table_6.obj,semantics/Table_6.json,Table_G3
+Table_7,Table,Furn Living-Side Table 07,,Vectorworks,pcd/Table_7.ply,obj/Table_7/Table_7.obj,semantics/Table_7.json,Table_G2
+Table_8,Table,Furn Office Fldg Tablg-32x72,,Vectorworks,pcd/Table_8.ply,obj/Table_8/Table_8.obj,semantics/Table_8.json,Table_G4
+Table_9,Table,Furn Office Fldg Tablg-32x96,,Vectorworks,pcd/Table_9.ply,obj/Table_9/Table_9.obj,semantics/Table_9.json,Table_G4
+Table_10,Table,Furn Office Credenza 48,,Vectorworks,pcd/Table_10.ply,obj/Table_10/Table_10.obj,semantics/Table_10.json,Table_G5
+Table_11,Table,Furn Office Credenza 66,,Vectorworks,pcd/Table_11.ply,obj/Table_11/Table_11.obj,semantics/Table_11.json,Table_G5
+Table_12,Table,Naughtone Frog Table FR-850-DIA,,Vectorworks,pcd/Table_12.ply,obj/Table_12/Table_12.obj,semantics/Table_12.json,Table_G6
+Table_13,Table,Naughtone Trace Table Large Circle TRA-1200,,Vectorworks,pcd/Table_13.ply,obj/Table_13/Table_13.obj,semantics/Table_13.json,Table_G6
+Table_14,Table,家具桌DP750x1500,,Vectorworks,pcd/Table_14.ply,obj/Table_14/Table_14.obj,semantics/Table_14.json,Table_G7
+Table_15,Table,家具桌RP750x1500,,Vectorworks,pcd/Table_15.ply,obj/Table_15/Table_15.obj,semantics/Table_15.json,Table_G7
+Table_16,Table,Furn Dining -Table-Round 42in 2,,Vectorworks,pcd/Table_16.ply,obj/Table_16/Table_16.obj,semantics/Table_16.json,Table_G8
+Table_17,Table,Furn Dining -Table-Round 48in,,Vectorworks,pcd/Table_17.ply,obj/Table_17/Table_17.obj,semantics/Table_17.json,Table_G8
+Table_18,Table,Johanson Design T-bone 140x70x72cm,,Vectorworks,pcd/Table_18.ply,obj/Table_18/Table_18.obj,semantics/Table_18.json,Table_G9
+Table_19,Table,Kl Scrum Table Flip Top 800x1400mm,,Vectorworks,pcd/Table_19.ply,obj/Table_19/Table_19.obj,semantics/Table_19.json,Table_G9
+Toilet_0,Toilet,Armitage Shanks Urinal S6118(01),,Vectorworks,pcd/Toilet_0.ply,obj/Toilet_0/Toilet_0.obj,semantics/Toilet_0.json,Toilet_G1
+Toilet_1,Toilet,Toto Urinal UT105UV,,Vectorworks,pcd/Toilet_1.ply,obj/Toilet_1/Toilet_1.obj,semantics/Toilet_1.json,Toilet_G1
+Toilet_2,Toilet,Toto Urinal UT104E,,Vectorworks,pcd/Toilet_2.ply,obj/Toilet_2/Toilet_2.obj,semantics/Toilet_2.json,Toilet_G1
+Toilet_3,Toilet,Sanitary Fixture Urinal Wall Hung Chamfer,,Vectorworks,pcd/Toilet_3.ply,obj/Toilet_3/Toilet_3.obj,semantics/Toilet_3.json,Toilet_G2
+Toilet_4,Toilet,American Standard Urinal 6601.012,,Vectorworks,pcd/Toilet_4.ply,obj/Toilet_4/Toilet_4.obj,semantics/Toilet_4.json,Toilet_G3
+Toilet_5,Toilet,American Standard Urinal 6561.017,,Vectorworks,pcd/Toilet_5.ply,obj/Toilet_5/Toilet_5.obj,semantics/Toilet_5.json,Toilet_G3
+Toilet_6,Toilet,Toto Urinal UT447E,,Vectorworks,pcd/Toilet_6.ply,obj/Toilet_6/Toilet_6.obj,semantics/Toilet_6.json,Toilet_G3
+Toilet_7,Toilet,Sanitary Fixture Urinal Wall Hung Round,,Vectorworks,pcd/Toilet_7.ply,obj/Toilet_7/Toilet_7.obj,semantics/Toilet_7.json,Toilet_G2
+Toilet_8,Toilet,Sanitary Fixture Urinal Floor Mount,,Vectorworks,pcd/Toilet_8.ply,obj/Toilet_8/Toilet_8.obj,semantics/Toilet_8.json,Toilet_G4
+Toilet_9,Toilet,American Standard Urinal 6400.014,,Vectorworks,pcd/Toilet_9.ply,obj/Toilet_9/Toilet_9.obj,semantics/Toilet_9.json,Toilet_G4
+Toilet_10,Toilet,American Standard Toilet 2462.100,,Vectorworks,pcd/Toilet_10.ply,obj/Toilet_10/Toilet_10.obj,semantics/Toilet_10.json,Toilet_G5
+Toilet_11,Toilet,American Standard Toilet 2876.016,,Vectorworks,pcd/Toilet_11.ply,obj/Toilet_11/Toilet_11.obj,semantics/Toilet_11.json,Toilet_G5
+Toilet_12,Toilet,American Standard Toilet 2002.014,,Vectorworks,pcd/Toilet_12.ply,obj/Toilet_12/Toilet_12.obj,semantics/Toilet_12.json,Toilet_G6
+Toilet_13,Toilet,Toto Toilet Drake CST744SL,,Vectorworks,pcd/Toilet_13.ply,obj/Toilet_13/Toilet_13.obj,semantics/Toilet_13.json,Toilet_G6
+Toilet_14,Toilet,Toto Toilet Eco Drake CST744E,,Vectorworks,pcd/Toilet_14.ply,obj/Toilet_14/Toilet_14.obj,semantics/Toilet_14.json,Toilet_G6
+Toilet_15,Toilet,Toto Toilet Promenade II MS814224CUFG,,Vectorworks,pcd/Toilet_15.ply,obj/Toilet_15/Toilet_15.obj,semantics/Toilet_15.json,Toilet_G6
+Toilet_16,Toilet,Kohler Toilet K-4325,,Vectorworks,pcd/Toilet_16.ply,obj/Toilet_16/Toilet_16.obj,semantics/Toilet_16.json,Toilet_G7
+Toilet_17,Toilet,American Standard Toilet 3351.101,,Vectorworks,pcd/Toilet_17.ply,obj/Toilet_17/Toilet_17.obj,semantics/Toilet_17.json,Toilet_G7
+Toilet_18,Toilet,American Standard Toilet 2234.001,,Vectorworks,pcd/Toilet_18.ply,obj/Toilet_18/Toilet_18.obj,semantics/Toilet_18.json,Toilet_G8
+Toilet_19,Toilet,Kohler Toilet K-4302-L,,Vectorworks,pcd/Toilet_19.ply,obj/Toilet_19/Toilet_19.obj,semantics/Toilet_19.json,Toilet_G8
+Extinguisher_0,Extinguisher,Fire-Products_Protection_Cea-Estintori_H27,,BIMobject,pcd/Extinguisher_0.ply,https://www.bimobject.com/en/cea-estintori/product/H27,https://www.bimobject.com/en/cea-estintori/product/H27,
+Extinguisher_1,Extinguisher,YNX-2.5,,BIMobject,pcd/Extinguisher_1.ply,https://www.bimobject.com/en/yamatoprotec/product/ynx-2_5,https://www.bimobject.com/en/yamatoprotec/product/ynx-2_5,Extinguisher_G1
+Extinguisher_2,Extinguisher,Fire_Safety-Nystrom-ABC_Dry_Chemical_Portable_Fire_Extinguisher,,BIMobject,pcd/Extinguisher_2.ply,https://www.bimobject.com/en/nystrom/product/nystrom-149,https://www.bimobject.com/en/nystrom/product/nystrom-149,Extinguisher_G1
+Extinguisher_3,Extinguisher,Fire-Products_Protection_Cea-Estintori_GL6WBX,,BIMobject,pcd/Extinguisher_3.ply,https://www.bimobject.com/en/cea-estintori/product/GL6WBX,https://www.bimobject.com/en/cea-estintori/product/GL6WBX,Extinguisher_G2
+Extinguisher_4,Extinguisher,Fire-Products_Protection_Cea-Estintori_PD1ES,,BIMobject,pcd/Extinguisher_4.ply,https://www.bimobject.com/en/cea-estintori/product/PD1ES,https://www.bimobject.com/en/cea-estintori/product/PD1ES,Extinguisher_G3
+Extinguisher_5,Extinguisher,Fire-Products_Protection_Cea-Estintori_PD9ES,,BIMobject,pcd/Extinguisher_5.ply,https://www.bimobject.com/en/cea-estintori/product/PD9ES,https://www.bimobject.com/en/cea-estintori/product/PD9ES,Extinguisher_G2
+Extinguisher_6,Extinguisher,Fire-Products_Protection_Cea-Estintori_PD30,,BIMobject,pcd/Extinguisher_6.ply,https://www.bimobject.com/en/cea-estintori/product/PD30,https://www.bimobject.com/en/cea-estintori/product/PD30,Extinguisher_G4
+Extinguisher_7,Extinguisher,Fire-Products_Protection_Cea-Estintori_PD50BE,,BIMobject,pcd/Extinguisher_7.ply,https://www.bimobject.com/en/cea-estintori/product/PD50BE,https://www.bimobject.com/en/cea-estintori/product/PD50BE,Extinguisher_G4
+Extinguisher_8,Extinguisher,Fire-Products_Protection_YAMATO-PROTEC_YA-10NX,,BIMobject,pcd/Extinguisher_8.ply,https://www.bimobject.com/en/yamatoprotec/product/ya-10nx,https://www.bimobject.com/en/yamatoprotec/product/ya-10nx,Extinguisher_G1
+Extinguisher_9,Extinguisher,NLRS_65_SE_FB_co2 blusser_saval,,BIMobject,pcd/Extinguisher_9.ply,https://www.bimobject.com/en/saval/product/8902800,https://www.bimobject.com/en/saval/product/8902800,Extinguisher_G5
+Extinguisher_10,Extinguisher,Fire-Products_Protection_Cea-Estintori_H2ES,,BIMobject,pcd/Extinguisher_10.ply,https://www.bimobject.com/en/cea-estintori/product/H2ES,https://www.bimobject.com/en/cea-estintori/product/H2ES,Extinguisher_G5
+Extinguisher_11,Extinguisher,Fire-Products_Protection_Cea-Estintori_H5ES,,BIMobject,pcd/Extinguisher_11.ply,https://www.bimobject.com/en/cea-estintori/product/H5ES,https://www.bimobject.com/en/cea-estintori/product/H5ES,
+Extinguisher_12,Extinguisher,Fire-Products_Protection_Cea-Estintori_PS100,,BIMobject,pcd/Extinguisher_12.ply,https://www.bimobject.com/en/cea-estintori/product/PS100,https://www.bimobject.com/en/cea-estintori/product/PS100,
+Extinguisher_13,Extinguisher,Fire-Products_Protection_Cea-Estintori_PD2ES,,BIMobject,pcd/Extinguisher_13.ply,https://www.bimobject.com/en/cea-estintori/product/PD2ES,https://www.bimobject.com/en/cea-estintori/product/PD2ES,Extinguisher_G3
+Extinguisher_14,Extinguisher,NLRS_65_SE_FB_poederblusser_saval (PG6),,BIMobject,pcd/Extinguisher_14.ply,https://www.bimobject.com/en/saval/product/8909051,https://www.bimobject.com/en/saval/product/8909051,Extinguisher_G6
+Extinguisher_15,Extinguisher,NLRS_65_SE_FB_poederblusser_saval (PG9),,BIMobject,pcd/Extinguisher_15.ply,https://www.bimobject.com/en/saval/product/8909200,https://www.bimobject.com/en/saval/product/8909200,Extinguisher_G6
+Extinguisher_16,Extinguisher,Equip Fire Extinguisher 4in,,Vectorworks,pcd/Extinguisher_16.ply,obj/Extinguisher_16/Extinguisher_16.obj,semantics/Extinguisher_16.json,Extinguisher_G7
+Extinguisher_17,Extinguisher,Equip Fire Extinguisher 5in,,Vectorworks,pcd/Extinguisher_17.ply,obj/Extinguisher_17/Extinguisher_17.obj,semantics/Extinguisher_17.json,Extinguisher_G7
+Extinguisher_18,Extinguisher,Equip Fire Extinguisher 6in,,Vectorworks,pcd/Extinguisher_18.ply,obj/Extinguisher_18/Extinguisher_18.obj,semantics/Extinguisher_18.json,Extinguisher_G7
+Extinguisher_19,Extinguisher,Equip Fire Extinguisher 7in,,Vectorworks,pcd/Extinguisher_19.ply,obj/Extinguisher_19/Extinguisher_19.obj,semantics/Extinguisher_19.json,Extinguisher_G7

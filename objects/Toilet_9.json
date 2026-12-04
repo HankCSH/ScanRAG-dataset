@@ -1,0 +1,18 @@
+{
+  "id": "Toilet_9",
+  "class": "Toilet",
+  "name": "American Standard Urinal 6400.014",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_9.ply",
+  "obj": "obj/Toilet_9/Toilet_9.obj",
+  "semantics": "semantics/Toilet_9.json",
+  "gt_matches": [
+    "Toilet_8"
+  ],
+  "match_group": "Toilet_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_9"
+  }
+}

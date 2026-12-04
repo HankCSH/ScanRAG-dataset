@@ -1,0 +1,20 @@
+{
+  "id": "Extinguisher_16",
+  "class": "Extinguisher",
+  "name": "Equip Fire Extinguisher 4in",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Extinguisher_16.ply",
+  "obj": "obj/Extinguisher_16/Extinguisher_16.obj",
+  "semantics": "semantics/Extinguisher_16.json",
+  "gt_matches": [
+    "Extinguisher_17",
+    "Extinguisher_18",
+    "Extinguisher_19"
+  ],
+  "match_group": "Extinguisher_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_16"
+  }
+}

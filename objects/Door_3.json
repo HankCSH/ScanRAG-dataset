@@ -1,0 +1,18 @@
+{
+  "id": "Door_3",
+  "class": "Door",
+  "name": "帶玻璃面板的門",
+  "size": "寬度750",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_3.ply",
+  "obj": "obj/Door_3/Door_3.obj",
+  "semantics": "semantics/Door_3.json",
+  "gt_matches": [
+    "Door_2"
+  ],
+  "match_group": "Door_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_3"
+  }
+}

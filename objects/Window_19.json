@@ -1,0 +1,19 @@
+{
+  "id": "Window_19",
+  "class": "Window",
+  "name": "Window-Pivot-Marvin-Full_Ellipse_RT28-Ultimate",
+  "size": "",
+  "source_library": "NBS",
+  "pcd": "pcd/Window_19.ply",
+  "obj": "obj/Window_19/Window_19.obj",
+  "semantics": "semantics/Window_19.json",
+  "gt_matches": [
+    "Window_5",
+    "Window_6"
+  ],
+  "match_group": "Window_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_19"
+  }
+}

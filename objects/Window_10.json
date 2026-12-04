@@ -1,0 +1,18 @@
+{
+  "id": "Window_10",
+  "class": "Window",
+  "name": "八角窗",
+  "size": "寬1200",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_10.ply",
+  "obj": "obj/Window_10/Window_10.obj",
+  "semantics": "semantics/Window_10.json",
+  "gt_matches": [
+    "Window_9"
+  ],
+  "match_group": "Window_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_10"
+  }
+}

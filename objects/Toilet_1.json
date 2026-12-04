@@ -1,0 +1,19 @@
+{
+  "id": "Toilet_1",
+  "class": "Toilet",
+  "name": "Toto Urinal UT105UV",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_1.ply",
+  "obj": "obj/Toilet_1/Toilet_1.obj",
+  "semantics": "semantics/Toilet_1.json",
+  "gt_matches": [
+    "Toilet_0",
+    "Toilet_2"
+  ],
+  "match_group": "Toilet_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_1"
+  }
+}

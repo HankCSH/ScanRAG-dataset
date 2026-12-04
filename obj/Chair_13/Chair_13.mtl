@@ -1,0 +1,20 @@
+newmtl Material_1
+Kd 0.933333 0.933333 0.933333
+d 1
+
+newmtl Material_2
+Kd 0.533333 0.533333 0.533333
+d 1
+
+newmtl Material_3
+Kd 1 1 1
+d 1
+
+newmtl Material_4
+Kd 0.733333 0.733333 0.733333
+d 1
+
+newmtl Material_5
+Kd 0.866667 0.866667 0.866667
+d 1
+

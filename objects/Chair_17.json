@@ -1,0 +1,18 @@
+{
+  "id": "Chair_17",
+  "class": "Chair",
+  "name": "Furniture_Office-Chairs_9to5_Seating_Cosmo_Mesh_3260",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Chair_17.ply",
+  "obj": "https://www.bimobject.com/en/9to5seating/product/chair_cosmo_mesh_3260",
+  "semantics": "https://www.bimobject.com/en/9to5seating/product/chair_cosmo_mesh_3260",
+  "gt_matches": [
+    "Chair_14"
+  ],
+  "match_group": "Chair_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_17"
+  }
+}

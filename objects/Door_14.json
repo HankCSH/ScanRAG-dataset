@@ -1,0 +1,18 @@
+{
+  "id": "Door_14",
+  "class": "Door",
+  "name": "BIMBox_DortekLtd_CompDoorLvs_RetailDoubleCrashDoor",
+  "size": "2050mmx2440mm",
+  "source_library": "NBS",
+  "pcd": "pcd/Door_14.ply",
+  "obj": "obj/Door_14/Door_14.obj",
+  "semantics": "semantics/Door_14.json",
+  "gt_matches": [
+    "Door_13"
+  ],
+  "match_group": "Door_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_14"
+  }
+}

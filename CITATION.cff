@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the data article and the research article below."
+title: "ScanRAG BIM object benchmark"
+type: dataset
+authors:
+  - family-names: Chen
+    given-names: Sou-Han
+    affiliation: "Department of Real Estate and Construction, The University of Hong Kong"
+  - family-names: Xue
+    given-names: Fan
+    affiliation: "Department of Real Estate and Construction, The University of Hong Kong"
+version: "1.0.0"
+# doi: TODO Zenodo DOI
+# license: TODO e.g. CC-BY-4.0
+references:
+  - type: article
+    title: "ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity"
+    authors:
+      - family-names: Chen
+        given-names: Sou-Han
+      - family-names: Xue
+        given-names: Fan
+    journal: "Automation in Construction"
+    # doi: TODO

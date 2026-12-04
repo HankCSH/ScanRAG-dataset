@@ -1,0 +1,19 @@
+{
+  "id": "Column_1",
+  "class": "Column",
+  "name": "弧形元素底蓋方圓柱",
+  "size": "高3000",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_1.ply",
+  "obj": "obj/Column_1/Column_1.obj",
+  "semantics": "semantics/Column_1.json",
+  "gt_matches": [
+    "Column_2",
+    "Column_3"
+  ],
+  "match_group": "Column_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_1"
+  }
+}

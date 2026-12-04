@@ -1,0 +1,18 @@
+{
+  "id": "Table_10",
+  "class": "Table",
+  "name": "Furn Office Credenza 48",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_10.ply",
+  "obj": "obj/Table_10/Table_10.obj",
+  "semantics": "semantics/Table_10.json",
+  "gt_matches": [
+    "Table_11"
+  ],
+  "match_group": "Table_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_10"
+  }
+}

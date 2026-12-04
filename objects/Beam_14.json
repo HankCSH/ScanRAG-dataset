@@ -1,0 +1,18 @@
+{
+  "id": "Beam_14",
+  "class": "Beam",
+  "name": "I-混凝土結構梁 T-混凝土",
+  "size": "450 (主要寬度，主要深度600)",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_14.ply",
+  "obj": "obj/Beam_14/Beam_14.obj",
+  "semantics": "semantics/Beam_14.json",
+  "gt_matches": [
+    "Beam_13"
+  ],
+  "match_group": "Beam_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_14"
+  }
+}

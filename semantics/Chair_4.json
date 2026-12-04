@@ -1,0 +1,288 @@
+{
+  "object_id": "Chair_4",
+  "category": "Chair",
+  "category_folder": "4_Chair",
+  "source_file": "Chair_editor.vwx",
+  "style": "",
+  "summary": {
+    "IFC_UUID": "{CAAF80B5-67AC-4263-BB53-63023841059B}",
+    "instanceID": "286443",
+    "prm0_name": "GlobalId",
+    "prm0_type": "16391",
+    "prm1_name": "OwnerHistory",
+    "prm1_type": "16385",
+    "prm1_value": "0",
+    "prm2_name": "Name",
+    "prm2_type": "16391",
+    "prm3_name": "Description",
+    "prm3_type": "7",
+    "prm3_value": "Chair",
+    "prm4_name": "ApplicableOccurrence",
+    "prm4_type": "16391",
+    "prm5_name": "HasPropertySets",
+    "prm5_type": "16412",
+    "prm6_name": "RepresentationMaps",
+    "prm6_type": "16403",
+    "prm7_name": "Tag",
+    "prm7_type": "16391",
+    "prm8_name": "ElementType",
+    "prm8_type": "16391",
+    "prm9_name": "AssemblyPlace",
+    "prm9_type": "16392",
+    "prm10_name": "PredefinedType",
+    "prm10_type": "8",
+    "prm10_value": "CHAIR",
+    "prm0_value": "1vMasdrfaHyRyd0G410G00",
+    "symbol_name": "Furn Dining- Chair 02",
+    "plugin": "锥形拉伸",
+    "角度": "1°",
+    "高度": "3.048e02"
+  },
+  "uuid": "e3a9149a-0c30-4344-9b14-ea3edfb93e73",
+  "class": "家具-主要",
+  "layer": "chair_19",
+  "geometry": {
+    "units": "mm",
+    "height": 646.6224837249129,
+    "width": 482.59999999999854,
+    "depth": 963.9006644085905,
+    "center_3d": [
+      15229.81193983766,
+      911.7869359840902,
+      481.95033220429525
+    ]
+  },
+  "type_code": 15,
+  "type_name": "Symbol",
+  "vw_name": "none",
+  "records": {
+    "NNA_4IfcFurnitureType": {
+      "IFC_UUID": "{CAAF80B5-67AC-4263-BB53-63023841059B}",
+      "instanceID": "286443",
+      "prm0_name": "GlobalId",
+      "prm0_type": "16391",
+      "prm0_value": "",
+      "prm1_name": "OwnerHistory",
+      "prm1_type": "16385",
+      "prm1_value": "0",
+      "prm2_name": "Name",
+      "prm2_type": "16391",
+      "prm2_value": "",
+      "prm3_name": "Description",
+      "prm3_type": "7",
+      "prm3_value": "Chair",
+      "prm4_name": "ApplicableOccurrence",
+      "prm4_type": "16391",
+      "prm4_value": "",
+      "prm5_name": "HasPropertySets",
+      "prm5_type": "16412",
+      "prm5_value": "",
+      "prm6_name": "RepresentationMaps",
+      "prm6_type": "16403",
+      "prm6_value": "",
+      "prm7_name": "Tag",
+      "prm7_type": "16391",
+      "prm7_value": "",
+      "prm8_name": "ElementType",
+      "prm8_type": "16391",
+      "prm8_value": "",
+      "prm9_name": "AssemblyPlace",
+      "prm9_type": "16392",
+      "prm9_value": "",
+      "prm10_name": "PredefinedType",
+      "prm10_type": "8",
+      "prm10_value": "CHAIR"
+    },
+    "NNA_IfcFurnitureType": {
+      "IFC_UUID": "{795A4DA7-D699-11F1-BF27-010101010000}",
+      "instanceID": "234458",
+      "prm0_name": "GlobalId",
+      "prm0_type": "16391",
+      "prm0_value": "1vMasdrfaHyRyd0G410G00",
+      "prm1_name": "OwnerHistory",
+      "prm1_type": "16385",
+      "prm1_value": "0",
+      "prm2_name": "Name",
+      "prm2_type": "16391",
+      "prm2_value": "",
+      "prm3_name": "Description",
+      "prm3_type": "7",
+      "prm3_value": "Chair",
+      "prm4_name": "ApplicableOccurrence",
+      "prm4_type": "16391",
+      "prm4_value": "",
+      "prm5_name": "HasPropertySets",
+      "prm5_type": "16412",
+      "prm5_value": "",
+      "prm6_name": "RepresentationMaps",
+      "prm6_type": "16403",
+      "prm6_value": "",
+      "prm7_name": "Tag",
+      "prm7_type": "16391",
+      "prm7_value": "",
+      "prm8_name": "ElementType",
+      "prm8_type": "16391",
+      "prm8_value": "",
+      "prm9_name": "AssemblyPlace",
+      "prm9_type": "16392",
+      "prm9_value": ""
+    }
+  },
+  "symbol_name": "Furn Dining- Chair 02",
+  "symbol_definition": {
+    "symbol_name": "Furn Dining- Chair 02",
+    "records": {
+      "NNA_IfcFurnitureType": {
+        "IFC_UUID": "{154BE18A-4828-4B56-8956-600D8D7512DF}",
+        "instanceID": "234458",
+        "prm0_name": "GlobalId",
+        "prm0_type": "16391",
+        "prm0_value": "",
+        "prm1_name": "OwnerHistory",
+        "prm1_type": "16385",
+        "prm1_value": "0",
+        "prm2_name": "Name",
+        "prm2_type": "16391",
+        "prm2_value": "",
+        "prm3_name": "Description",
+        "prm3_type": "7",
+        "prm3_value": "Chair",
+        "prm4_name": "ApplicableOccurrence",
+        "prm4_type": "16391",
+        "prm4_value": "",
+        "prm5_name": "HasPropertySets",
+        "prm5_type": "16412",
+        "prm5_value": "",
+        "prm6_name": "RepresentationMaps",
+        "prm6_type": "16403",
+        "prm6_value": "",
+        "prm7_name": "Tag",
+        "prm7_type": "16391",
+        "prm7_value": "",
+        "prm8_name": "ElementType",
+        "prm8_type": "16391",
+        "prm8_value": "",
+        "prm9_name": "AssemblyPlace",
+        "prm9_type": "16392",
+        "prm9_value": ""
+      },
+      "NNA_4IfcFurnitureType": {
+        "IFC_UUID": "{CAAF80B5-67AC-4263-BB53-63023841059B}",
+        "instanceID": "286443",
+        "prm0_name": "GlobalId",
+        "prm0_type": "16391",
+        "prm0_value": "",
+        "prm1_name": "OwnerHistory",
+        "prm1_type": "16385",
+        "prm1_value": "0",
+        "prm2_name": "Name",
+        "prm2_type": "16391",
+        "prm2_value": "",
+        "prm3_name": "Description",
+        "prm3_type": "7",
+        "prm3_value": "Chair",
+        "prm4_name": "ApplicableOccurrence",
+        "prm4_type": "16391",
+        "prm4_value": "",
+        "prm5_name": "HasPropertySets",
+        "prm5_type": "16412",
+        "prm5_value": "",
+        "prm6_name": "RepresentationMaps",
+        "prm6_type": "16403",
+        "prm6_value": "",
+        "prm7_name": "Tag",
+        "prm7_type": "16391",
+        "prm7_value": "",
+        "prm8_name": "ElementType",
+        "prm8_type": "16391",
+        "prm8_value": "",
+        "prm9_name": "AssemblyPlace",
+        "prm9_type": "16392",
+        "prm9_value": "",
+        "prm10_name": "PredefinedType",
+        "prm10_type": "8",
+        "prm10_value": "CHAIR"
+      }
+    },
+    "contents": [
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "3.048e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "3.048e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "3.048e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "3.048e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "3.048e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "3.048e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "3.048e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "3.048e02"
+          }
+        }
+      }
+    ]
+  },
+  "ifc": {
+    "entity": "IfcFurnitureType",
+    "attributes": {
+      "GlobalId": "16391",
+      "Name": "16391",
+      "Description": "7",
+      "Tag": "16391"
+    }
+  },
+  "exported_at": "2026-12-04T16:10:32"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "Chair_8",
+  "class": "Chair",
+  "name": "Furn Office Chair Office Tall",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_8.ply",
+  "obj": "obj/Chair_8/Chair_8.obj",
+  "semantics": "semantics/Chair_8.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_8"
+  }
+}

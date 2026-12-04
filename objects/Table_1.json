@@ -1,0 +1,19 @@
+{
+  "id": "Table_1",
+  "class": "Table",
+  "name": "Furn Living-CB Parasons CoffeeTable Rectagle",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_1.ply",
+  "obj": "obj/Table_1/Table_1.obj",
+  "semantics": "semantics/Table_1.json",
+  "gt_matches": [
+    "Table_0",
+    "Table_2"
+  ],
+  "match_group": "Table_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_1"
+  }
+}

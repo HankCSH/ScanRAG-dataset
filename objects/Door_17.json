@@ -1,0 +1,18 @@
+{
+  "id": "Door_17",
+  "class": "Door",
+  "name": "BIMBox_DortekLtd_CompDrsts_HygienicGRP-60MinFRPair",
+  "size": "1050mmx2040mm",
+  "source_library": "NBS",
+  "pcd": "pcd/Door_17.ply",
+  "obj": "obj/Door_17/Door_17.obj",
+  "semantics": "semantics/Door_17.json",
+  "gt_matches": [
+    "Door_18"
+  ],
+  "match_group": "Door_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_17"
+  }
+}

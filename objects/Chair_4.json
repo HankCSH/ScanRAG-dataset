@@ -1,0 +1,19 @@
+{
+  "id": "Chair_4",
+  "class": "Chair",
+  "name": "Furn Dinning- Chair 02",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_4.ply",
+  "obj": "obj/Chair_4/Chair_4.obj",
+  "semantics": "semantics/Chair_4.json",
+  "gt_matches": [
+    "Chair_0",
+    "Chair_3"
+  ],
+  "match_group": "Chair_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_4"
+  }
+}

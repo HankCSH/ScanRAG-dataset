@@ -1,0 +1,18 @@
+{
+  "id": "Toilet_7",
+  "class": "Toilet",
+  "name": "Sanitary Fixture Urinal Wall Hung Round",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_7.ply",
+  "obj": "obj/Toilet_7/Toilet_7.obj",
+  "semantics": "semantics/Toilet_7.json",
+  "gt_matches": [
+    "Toilet_3"
+  ],
+  "match_group": "Toilet_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_7"
+  }
+}

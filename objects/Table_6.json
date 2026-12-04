@@ -1,0 +1,19 @@
+{
+  "id": "Table_6",
+  "class": "Table",
+  "name": "Naughtone Dalby Table Bar Height DAL20BH",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_6.ply",
+  "obj": "obj/Table_6/Table_6.obj",
+  "semantics": "semantics/Table_6.json",
+  "gt_matches": [
+    "Table_4",
+    "Table_5"
+  ],
+  "match_group": "Table_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_6"
+  }
+}

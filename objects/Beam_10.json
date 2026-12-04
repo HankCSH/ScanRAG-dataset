@@ -1,0 +1,19 @@
+{
+  "id": "Beam_10",
+  "class": "Beam",
+  "name": "I-鋼結構梁 T型",
+  "size": "WT18x80",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_10.ply",
+  "obj": "obj/Beam_10/Beam_10.obj",
+  "semantics": "semantics/Beam_10.json",
+  "gt_matches": [
+    "Beam_9",
+    "Beam_19"
+  ],
+  "match_group": "Beam_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_10"
+  }
+}

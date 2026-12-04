@@ -1,0 +1,20 @@
+{
+  "id": "Beam_18",
+  "class": "Beam",
+  "name": "I-鋼結構梁 寬凸緣",
+  "size": "W44x335",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Beam_18.ply",
+  "obj": "obj/Beam_18/Beam_18.obj",
+  "semantics": "semantics/Beam_18.json",
+  "gt_matches": [
+    "Beam_0",
+    "Beam_1",
+    "Beam_2"
+  ],
+  "match_group": "Beam_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Beam_18"
+  }
+}

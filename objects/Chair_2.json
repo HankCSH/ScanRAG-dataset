@@ -1,0 +1,18 @@
+{
+  "id": "Chair_2",
+  "class": "Chair",
+  "name": "Furn-Bar Stool 03",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_2.ply",
+  "obj": "obj/Chair_2/Chair_2.obj",
+  "semantics": "semantics/Chair_2.json",
+  "gt_matches": [
+    "Chair_1"
+  ],
+  "match_group": "Chair_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "Door_0",
+  "class": "Door",
+  "name": "不等邊配對雙出口彈簧門",
+  "size": "寬度910",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_0.ply",
+  "obj": "obj/Door_0/Door_0.obj",
+  "semantics": "semantics/Door_0.json",
+  "gt_matches": [
+    "Door_1"
+  ],
+  "match_group": "Door_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_0"
+  }
+}

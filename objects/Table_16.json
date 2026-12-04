@@ -1,0 +1,18 @@
+{
+  "id": "Table_16",
+  "class": "Table",
+  "name": "Furn Dining -Table-Round 42in 2",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_16.ply",
+  "obj": "obj/Table_16/Table_16.obj",
+  "semantics": "semantics/Table_16.json",
+  "gt_matches": [
+    "Table_17"
+  ],
+  "match_group": "Table_G8",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_16"
+  }
+}

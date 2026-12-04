@@ -1,0 +1,18 @@
+{
+  "id": "Column_4",
+  "class": "Column",
+  "name": "弧形元素方粗琢方圓柱",
+  "size": "高3300",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_4.ply",
+  "obj": "obj/Column_4/Column_4.obj",
+  "semantics": "semantics/Column_4.json",
+  "gt_matches": [
+    "Column_5"
+  ],
+  "match_group": "Column_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_4"
+  }
+}

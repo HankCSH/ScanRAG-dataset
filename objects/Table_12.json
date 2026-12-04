@@ -1,0 +1,18 @@
+{
+  "id": "Table_12",
+  "class": "Table",
+  "name": "Naughtone Frog Table FR-850-DIA",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_12.ply",
+  "obj": "obj/Table_12/Table_12.obj",
+  "semantics": "semantics/Table_12.json",
+  "gt_matches": [
+    "Table_13"
+  ],
+  "match_group": "Table_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_12"
+  }
+}

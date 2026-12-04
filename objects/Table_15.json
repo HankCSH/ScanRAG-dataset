@@ -1,0 +1,18 @@
+{
+  "id": "Table_15",
+  "class": "Table",
+  "name": "家具桌RP750x1500",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_15.ply",
+  "obj": "obj/Table_15/Table_15.obj",
+  "semantics": "semantics/Table_15.json",
+  "gt_matches": [
+    "Table_14"
+  ],
+  "match_group": "Table_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_15"
+  }
+}

@@ -1,0 +1,17 @@
+# Concrete wall
+newmtl Wall
+helios_classification 1
+
+# Painted metal door
+newmtl Door
+helios_classification 2
+
+# Glass
+newmtl Glass
+helios_classification 3
+
+#Kd r g b
+#Diffuse reflectance (diffuse color).
+#This is the key parameter for LiDAR intensity: higher Kd → more energy scattered back toward the sensor (assuming Lambertian model).
+#Values typically in [0,1]
+#[0,1]; think of it as “how bright / reflective the surface is” under diffuse illumination.

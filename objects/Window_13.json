@@ -1,0 +1,18 @@
+{
+  "id": "Window_13",
+  "class": "Window",
+  "name": "窗上旋轉3W",
+  "size": "寬2500,高1500",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_13.ply",
+  "obj": "obj/Window_13/Window_13.obj",
+  "semantics": "semantics/Window_13.json",
+  "gt_matches": [
+    "Window_14"
+  ],
+  "match_group": "Window_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_13"
+  }
+}

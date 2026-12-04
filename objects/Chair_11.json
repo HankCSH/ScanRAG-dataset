@@ -1,0 +1,18 @@
+{
+  "id": "Chair_11",
+  "class": "Chair",
+  "name": "Furn Office Chair Wide Back",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_11.ply",
+  "obj": "obj/Chair_11/Chair_11.obj",
+  "semantics": "semantics/Chair_11.json",
+  "gt_matches": [
+    "Chair_13"
+  ],
+  "match_group": "Chair_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_11"
+  }
+}

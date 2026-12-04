@@ -1,0 +1,16 @@
+{
+  "id": "Chair_18",
+  "class": "Chair",
+  "name": "Monarch Boardroom Chair",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Chair_18.ply",
+  "obj": "https://www.bimobject.com/en/jasonl/product/monarch-boardroom-chair-medium-back",
+  "semantics": "https://www.bimobject.com/en/jasonl/product/monarch-boardroom-chair-medium-back",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_18"
+  }
+}

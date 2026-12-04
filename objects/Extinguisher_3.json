@@ -1,0 +1,18 @@
+{
+  "id": "Extinguisher_3",
+  "class": "Extinguisher",
+  "name": "Fire-Products_Protection_Cea-Estintori_GL6WBX",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_3.ply",
+  "obj": "https://www.bimobject.com/en/cea-estintori/product/GL6WBX",
+  "semantics": "https://www.bimobject.com/en/cea-estintori/product/GL6WBX",
+  "gt_matches": [
+    "Extinguisher_5"
+  ],
+  "match_group": "Extinguisher_G2",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_3"
+  }
+}

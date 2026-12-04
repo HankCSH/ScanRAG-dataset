@@ -1,0 +1,19 @@
+{
+  "id": "Window_2",
+  "class": "Window",
+  "name": "對開窗",
+  "size": "寬1500,高1300",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_2.ply",
+  "obj": "obj/Window_2/Window_2.obj",
+  "semantics": "semantics/Window_2.json",
+  "gt_matches": [
+    "Window_0",
+    "Window_1"
+  ],
+  "match_group": "Window_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_2"
+  }
+}

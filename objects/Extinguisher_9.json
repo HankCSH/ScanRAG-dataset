@@ -1,0 +1,18 @@
+{
+  "id": "Extinguisher_9",
+  "class": "Extinguisher",
+  "name": "NLRS_65_SE_FB_co2 blusser_saval",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_9.ply",
+  "obj": "https://www.bimobject.com/en/saval/product/8902800",
+  "semantics": "https://www.bimobject.com/en/saval/product/8902800",
+  "gt_matches": [
+    "Extinguisher_10"
+  ],
+  "match_group": "Extinguisher_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_9"
+  }
+}

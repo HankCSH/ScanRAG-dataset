@@ -1,0 +1,16 @@
+{
+  "id": "Chair_10",
+  "class": "Chair",
+  "name": "Furn Office Chair Swivel Ergonomic",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_10.ply",
+  "obj": "obj/Chair_10/Chair_10.obj",
+  "semantics": "semantics/Chair_10.json",
+  "gt_matches": [],
+  "match_group": null,
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_10"
+  }
+}

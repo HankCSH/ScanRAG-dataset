@@ -1,0 +1,19 @@
+{
+  "id": "Chair_5",
+  "class": "Chair",
+  "name": "Furn Livinf-CB Tux Chair",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Chair_5.ply",
+  "obj": "obj/Chair_5/Chair_5.obj",
+  "semantics": "semantics/Chair_5.json",
+  "gt_matches": [
+    "Chair_6",
+    "Chair_7"
+  ],
+  "match_group": "Chair_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Chair_5"
+  }
+}

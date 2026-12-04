@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+# intermediate files written by code/
+work/
+__pycache__/
+*.pyc

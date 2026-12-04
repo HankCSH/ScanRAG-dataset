@@ -1,0 +1,288 @@
+{
+  "object_id": "Table_7",
+  "category": "Table",
+  "category_folder": "5_Table",
+  "source_file": "Table_editor.vwx",
+  "style": "",
+  "summary": {
+    "IFC_UUID": "{1AC2F0DD-A0CE-4AD0-B990-980BB7EC924F}",
+    "instanceID": "303607",
+    "prm0_name": "GlobalId",
+    "prm0_type": "16391",
+    "prm1_name": "OwnerHistory",
+    "prm1_type": "16385",
+    "prm1_value": "0",
+    "prm2_name": "Name",
+    "prm2_type": "16391",
+    "prm3_name": "Description",
+    "prm3_type": "7",
+    "prm3_value": "Side Table",
+    "prm4_name": "ApplicableOccurrence",
+    "prm4_type": "16391",
+    "prm5_name": "HasPropertySets",
+    "prm5_type": "16412",
+    "prm6_name": "RepresentationMaps",
+    "prm6_type": "16403",
+    "prm7_name": "Tag",
+    "prm7_type": "16391",
+    "prm8_name": "ElementType",
+    "prm8_type": "16391",
+    "prm9_name": "AssemblyPlace",
+    "prm9_type": "16392",
+    "prm10_name": "PredefinedType",
+    "prm10_type": "8",
+    "prm10_value": "TABLE",
+    "prm0_value": "1AWB3kqtiHyRyd0G410G00",
+    "symbol_name": "Furn Living- Side Table 07",
+    "plugin": "锥形拉伸",
+    "角度": "1°",
+    "高度": "-6.095999999999999e02"
+  },
+  "uuid": "5b96c4da-4719-4b4e-9e49-23a8837a4cac",
+  "class": "家具-主要",
+  "layer": "设计图层-1",
+  "geometry": {
+    "units": "mm",
+    "height": 609.6000000000003,
+    "width": 609.5999999999985,
+    "depth": 685.8000000000001,
+    "center_3d": [
+      19572.089632857173,
+      -5.684341886080802e-14,
+      342.90000000000003
+    ]
+  },
+  "type_code": 15,
+  "type_name": "Symbol",
+  "vw_name": "none",
+  "records": {
+    "NNA_4IfcFurnitureType": {
+      "IFC_UUID": "{1AC2F0DD-A0CE-4AD0-B990-980BB7EC924F}",
+      "instanceID": "303607",
+      "prm0_name": "GlobalId",
+      "prm0_type": "16391",
+      "prm0_value": "",
+      "prm1_name": "OwnerHistory",
+      "prm1_type": "16385",
+      "prm1_value": "0",
+      "prm2_name": "Name",
+      "prm2_type": "16391",
+      "prm2_value": "",
+      "prm3_name": "Description",
+      "prm3_type": "7",
+      "prm3_value": "Side Table",
+      "prm4_name": "ApplicableOccurrence",
+      "prm4_type": "16391",
+      "prm4_value": "",
+      "prm5_name": "HasPropertySets",
+      "prm5_type": "16412",
+      "prm5_value": "",
+      "prm6_name": "RepresentationMaps",
+      "prm6_type": "16403",
+      "prm6_value": "",
+      "prm7_name": "Tag",
+      "prm7_type": "16391",
+      "prm7_value": "",
+      "prm8_name": "ElementType",
+      "prm8_type": "16391",
+      "prm8_value": "",
+      "prm9_name": "AssemblyPlace",
+      "prm9_type": "16392",
+      "prm9_value": "",
+      "prm10_name": "PredefinedType",
+      "prm10_type": "8",
+      "prm10_value": "TABLE"
+    },
+    "NNA_IfcFurnitureType": {
+      "IFC_UUID": "{4A80B0EE-D37B-11F1-BF27-010101010000}",
+      "instanceID": "251280",
+      "prm0_name": "GlobalId",
+      "prm0_type": "16391",
+      "prm0_value": "1AWB3kqtiHyRyd0G410G00",
+      "prm1_name": "OwnerHistory",
+      "prm1_type": "16385",
+      "prm1_value": "0",
+      "prm2_name": "Name",
+      "prm2_type": "16391",
+      "prm2_value": "",
+      "prm3_name": "Description",
+      "prm3_type": "7",
+      "prm3_value": "Side Table",
+      "prm4_name": "ApplicableOccurrence",
+      "prm4_type": "16391",
+      "prm4_value": "",
+      "prm5_name": "HasPropertySets",
+      "prm5_type": "16412",
+      "prm5_value": "",
+      "prm6_name": "RepresentationMaps",
+      "prm6_type": "16403",
+      "prm6_value": "",
+      "prm7_name": "Tag",
+      "prm7_type": "16391",
+      "prm7_value": "",
+      "prm8_name": "ElementType",
+      "prm8_type": "16391",
+      "prm8_value": "",
+      "prm9_name": "AssemblyPlace",
+      "prm9_type": "16392",
+      "prm9_value": ""
+    }
+  },
+  "symbol_name": "Furn Living- Side Table 07",
+  "symbol_definition": {
+    "symbol_name": "Furn Living- Side Table 07",
+    "records": {
+      "NNA_IfcFurnitureType": {
+        "IFC_UUID": "{5CFD9B50-B0BE-47C4-9AAE-4264368524D5}",
+        "instanceID": "251280",
+        "prm0_name": "GlobalId",
+        "prm0_type": "16391",
+        "prm0_value": "",
+        "prm1_name": "OwnerHistory",
+        "prm1_type": "16385",
+        "prm1_value": "0",
+        "prm2_name": "Name",
+        "prm2_type": "16391",
+        "prm2_value": "",
+        "prm3_name": "Description",
+        "prm3_type": "7",
+        "prm3_value": "Side Table",
+        "prm4_name": "ApplicableOccurrence",
+        "prm4_type": "16391",
+        "prm4_value": "",
+        "prm5_name": "HasPropertySets",
+        "prm5_type": "16412",
+        "prm5_value": "",
+        "prm6_name": "RepresentationMaps",
+        "prm6_type": "16403",
+        "prm6_value": "",
+        "prm7_name": "Tag",
+        "prm7_type": "16391",
+        "prm7_value": "",
+        "prm8_name": "ElementType",
+        "prm8_type": "16391",
+        "prm8_value": "",
+        "prm9_name": "AssemblyPlace",
+        "prm9_type": "16392",
+        "prm9_value": ""
+      },
+      "NNA_4IfcFurnitureType": {
+        "IFC_UUID": "{1AC2F0DD-A0CE-4AD0-B990-980BB7EC924F}",
+        "instanceID": "303607",
+        "prm0_name": "GlobalId",
+        "prm0_type": "16391",
+        "prm0_value": "",
+        "prm1_name": "OwnerHistory",
+        "prm1_type": "16385",
+        "prm1_value": "0",
+        "prm2_name": "Name",
+        "prm2_type": "16391",
+        "prm2_value": "",
+        "prm3_name": "Description",
+        "prm3_type": "7",
+        "prm3_value": "Side Table",
+        "prm4_name": "ApplicableOccurrence",
+        "prm4_type": "16391",
+        "prm4_value": "",
+        "prm5_name": "HasPropertySets",
+        "prm5_type": "16412",
+        "prm5_value": "",
+        "prm6_name": "RepresentationMaps",
+        "prm6_type": "16403",
+        "prm6_value": "",
+        "prm7_name": "Tag",
+        "prm7_type": "16391",
+        "prm7_value": "",
+        "prm8_name": "ElementType",
+        "prm8_type": "16391",
+        "prm8_value": "",
+        "prm9_name": "AssemblyPlace",
+        "prm9_type": "16392",
+        "prm9_value": "",
+        "prm10_name": "PredefinedType",
+        "prm10_type": "8",
+        "prm10_value": "TABLE"
+      }
+    },
+    "contents": [
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "-6.095999999999999e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "-6.095999999999999e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "-6.095999999999999e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "-6.095999999999999e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "-6.095999999999999e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "-6.095999999999999e02"
+          }
+        }
+      },
+      {
+        "type_code": 86,
+        "type_name": "Plug-in Object",
+        "plugin_object": {
+          "plugin": "Tapered Extrude",
+          "plugin_localized": "锥形拉伸",
+          "style": "",
+          "parameters": {
+            "Angle": "1°",
+            "Height": "-6.095999999999999e02"
+          },
+          "parameters_localized": {
+            "角度": "1°",
+            "高度": "-6.095999999999999e02"
+          }
+        }
+      }
+    ]
+  },
+  "ifc": {
+    "entity": "IfcFurnitureType",
+    "attributes": {
+      "GlobalId": "16391",
+      "Name": "16391",
+      "Description": "7",
+      "Tag": "16391"
+    }
+  },
+  "exported_at": "2026-12-04T16:15:01"
+}

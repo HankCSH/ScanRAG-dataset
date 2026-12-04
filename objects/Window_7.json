@@ -1,0 +1,18 @@
+{
+  "id": "Window_7",
+  "class": "Window",
+  "name": "拱形雙懸窗",
+  "size": "寬950,高1300",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_7.ply",
+  "obj": "obj/Window_7/Window_7.obj",
+  "semantics": "semantics/Window_7.json",
+  "gt_matches": [
+    "Window_8"
+  ],
+  "match_group": "Window_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_7"
+  }
+}

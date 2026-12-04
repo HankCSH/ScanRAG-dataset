@@ -1,0 +1,20 @@
+{
+  "id": "Door_9",
+  "class": "Door",
+  "name": "帶視覺面板的門",
+  "size": "寬度910",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Door_9.ply",
+  "obj": "obj/Door_9/Door_9.obj",
+  "semantics": "semantics/Door_9.json",
+  "gt_matches": [
+    "Door_15",
+    "Door_16",
+    "Door_19"
+  ],
+  "match_group": "Door_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_9"
+  }
+}

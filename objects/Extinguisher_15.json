@@ -1,0 +1,18 @@
+{
+  "id": "Extinguisher_15",
+  "class": "Extinguisher",
+  "name": "NLRS_65_SE_FB_poederblusser_saval (PG9)",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_15.ply",
+  "obj": "https://www.bimobject.com/en/saval/product/8909200",
+  "semantics": "https://www.bimobject.com/en/saval/product/8909200",
+  "gt_matches": [
+    "Extinguisher_14"
+  ],
+  "match_group": "Extinguisher_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_15"
+  }
+}

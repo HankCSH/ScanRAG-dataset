@@ -1,0 +1,18 @@
+{
+  "id": "Column_17",
+  "class": "Column",
+  "name": "弧形元素多利安式圓柱",
+  "size": "高3000",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Column_17.ply",
+  "obj": "obj/Column_17/Column_17.obj",
+  "semantics": "semantics/Column_17.json",
+  "gt_matches": [
+    "Column_16"
+  ],
+  "match_group": "Column_G7",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Column_17"
+  }
+}

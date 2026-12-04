@@ -1,0 +1,19 @@
+{
+  "id": "Window_6",
+  "class": "Window",
+  "name": "圓形窗",
+  "size": "寬1200",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_6.ply",
+  "obj": "obj/Window_6/Window_6.obj",
+  "semantics": "semantics/Window_6.json",
+  "gt_matches": [
+    "Window_5",
+    "Window_19"
+  ],
+  "match_group": "Window_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_6"
+  }
+}

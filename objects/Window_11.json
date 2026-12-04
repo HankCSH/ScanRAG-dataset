@@ -1,0 +1,19 @@
+{
+  "id": "Window_11",
+  "class": "Window",
+  "name": "雙懸掛窗2W",
+  "size": "寬1750,高1500",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Window_11.ply",
+  "obj": "obj/Window_11/Window_11.obj",
+  "semantics": "semantics/Window_11.json",
+  "gt_matches": [
+    "Window_12",
+    "Window_18"
+  ],
+  "match_group": "Window_G6",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Window_11"
+  }
+}

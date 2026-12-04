@@ -1,0 +1,19 @@
+{
+  "id": "Table_4",
+  "class": "Table",
+  "name": "Kl Zig Table Rect",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_4.ply",
+  "obj": "obj/Table_4/Table_4.obj",
+  "semantics": "semantics/Table_4.json",
+  "gt_matches": [
+    "Table_5",
+    "Table_6"
+  ],
+  "match_group": "Table_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_4"
+  }
+}

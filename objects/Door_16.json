@@ -1,0 +1,20 @@
+{
+  "id": "Door_16",
+  "class": "Door",
+  "name": "BIMBox_DortekLtd_CompDoorLvs_RetailHingedSingleDoorDoubleAction 825mmx2040mm",
+  "size": "",
+  "source_library": "NBS",
+  "pcd": "pcd/Door_16.ply",
+  "obj": "obj/Door_16/Door_16.obj",
+  "semantics": "semantics/Door_16.json",
+  "gt_matches": [
+    "Door_9",
+    "Door_15",
+    "Door_19"
+  ],
+  "match_group": "Door_G4",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Door_16"
+  }
+}

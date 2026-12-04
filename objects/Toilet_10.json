@@ -1,0 +1,18 @@
+{
+  "id": "Toilet_10",
+  "class": "Toilet",
+  "name": "American Standard Toilet 2462.100",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Toilet_10.ply",
+  "obj": "obj/Toilet_10/Toilet_10.obj",
+  "semantics": "semantics/Toilet_10.json",
+  "gt_matches": [
+    "Toilet_11"
+  ],
+  "match_group": "Toilet_G5",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Toilet_10"
+  }
+}

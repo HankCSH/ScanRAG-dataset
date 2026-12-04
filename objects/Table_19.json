@@ -1,0 +1,18 @@
+{
+  "id": "Table_19",
+  "class": "Table",
+  "name": "Kl Scrum Table Flip Top 800x1400mm",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_19.ply",
+  "obj": "obj/Table_19/Table_19.obj",
+  "semantics": "semantics/Table_19.json",
+  "gt_matches": [
+    "Table_18"
+  ],
+  "match_group": "Table_G9",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_19"
+  }
+}

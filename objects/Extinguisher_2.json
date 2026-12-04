@@ -1,0 +1,19 @@
+{
+  "id": "Extinguisher_2",
+  "class": "Extinguisher",
+  "name": "Fire_Safety-Nystrom-ABC_Dry_Chemical_Portable_Fire_Extinguisher",
+  "size": "",
+  "source_library": "BIMobject",
+  "pcd": "pcd/Extinguisher_2.ply",
+  "obj": "https://www.bimobject.com/en/nystrom/product/nystrom-149",
+  "semantics": "https://www.bimobject.com/en/nystrom/product/nystrom-149",
+  "gt_matches": [
+    "Extinguisher_1",
+    "Extinguisher_8"
+  ],
+  "match_group": "Extinguisher_G1",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Extinguisher_2"
+  }
+}

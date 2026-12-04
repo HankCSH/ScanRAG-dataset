@@ -1,0 +1,19 @@
+{
+  "id": "Table_5",
+  "class": "Table",
+  "name": "Ki Zig Table Poseur Height 1000mm D",
+  "size": "",
+  "source_library": "Vectorworks",
+  "pcd": "pcd/Table_5.ply",
+  "obj": "obj/Table_5/Table_5.obj",
+  "semantics": "semantics/Table_5.json",
+  "gt_matches": [
+    "Table_4",
+    "Table_6"
+  ],
+  "match_group": "Table_G3",
+  "features": {
+    "file": "features/combined.csv",
+    "row_id": "Table_5"
+  }
+}
