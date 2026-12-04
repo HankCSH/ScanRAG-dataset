@@ -4,9 +4,9 @@
 
 This dataset pairs 160 building information modeling (BIM) objects with simulated terrestrial laser scanning (TLS) point clouds and manually annotated similarity, to support the retrieval of BIM objects from scans in the Scan-to-BIM process. It covers eight classes (beams, columns, doors, windows, chairs, tables, toilets and fire extinguishers; 20 per class) from the Vectorworks object library, the NBS National BIM Library and BIMobject.
 
-- Data article: S.-H. Chen, F. Xue, *Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations*, Data in Brief (under review; DOI: TODO)
-- Research article: S.-H. Chen, F. Xue, *ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity*, Automation in Construction (under review; DOI: TODO)
-- Archived release: Mendeley Data, DOI: TODO (10.17632/xxxxxxxxxx.1)
+- Data article: S.-H. Chen, F. Xue, *Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations*, Data in Brief (submitted)
+- Research article: S.-H. Chen, F. Xue, *ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity*, Automation in Construction (submitted)
+- Dataset: S.-H. Chen, F. Xue, Mendeley Data, V1 (2026), https://doi.org/10.17632/5p6pbtj6r2.1; GitHub: https://github.com/HankCSH/ScanRAG-dataset
 
 ![The 160 BIM objects, 20 per class](docs/bim_objects.jpg)
 *The 160 BIM objects: (a) beam (cross-sections), (b) column, (c) door, (d) window, (e) chair, (f) table, (g) toilet, (h) fire extinguisher. Numbers are object IDs.*
@@ -128,15 +128,24 @@ See [`LICENSE`](LICENSE). Objects from BIMobject are not redistributed and remai
 
 ## Citation
 
-If you use this dataset, please cite the data article and the research article (see also [`CITATION.cff`](CITATION.cff)):
+If you use this dataset, please cite the dataset, the data article and the research article (see also [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
+@misc{chen2026data,
+  author    = {Chen, Sou-Han and Xue, Fan},
+  title     = {Dataset for Scan-to-{BIM} object retrieval: {BIM} objects, simulated laser scans, and similarity annotations},
+  publisher = {Mendeley Data},
+  version   = {V1},
+  year      = {2026},
+  doi       = {10.17632/5p6pbtj6r2.1}
+}
+
 @article{chen2026dib,
   author  = {Chen, Sou-Han and Xue, Fan},
   title   = {Dataset for Scan-to-{BIM} object retrieval: {BIM} objects, simulated laser scans, and similarity annotations},
   journal = {Data in Brief},
   year    = {2026},
-  note    = {Under review}
+  note    = {Submitted}
 }
 
 @article{chen2026scanrag,
@@ -144,7 +153,7 @@ If you use this dataset, please cite the data article and the research article (
   title   = {{ScanRAG}: Automated {BIM} retrieval and creation from point clouds via hybrid {3D} similarity},
   journal = {Automation in Construction},
   year    = {2026},
-  note    = {Under review}
+  note    = {Submitted}
 }
 ```
 

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this dataset, please cite the data article and the research article below."
+message: "If you use this dataset, please cite it and the data article and research article below."
 title: "Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations"
 type: dataset
 authors:
@@ -15,7 +15,8 @@ version: "1.0.0"
 date-released: "2026-12-04"
 license: CC-BY-4.0
 repository-code: "https://github.com/HankCSH/ScanRAG-dataset"
-# doi: TODO Mendeley Data DOI (10.17632/xxxxxxxxxx.1)
+doi: "10.17632/5p6pbtj6r2.1"
+url: "https://doi.org/10.17632/5p6pbtj6r2.1"
 keywords:
   - Building information modeling
   - Scan-to-BIM
