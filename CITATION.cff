@@ -1,18 +1,44 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite the data article and the research article below."
-title: "ScanRAG BIM object benchmark"
+title: "Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations"
 type: dataset
 authors:
   - family-names: Chen
     given-names: Sou-Han
     affiliation: "Department of Real Estate and Construction, The University of Hong Kong"
+    email: hankchen@connect.hku.hk
   - family-names: Xue
     given-names: Fan
     affiliation: "Department of Real Estate and Construction, The University of Hong Kong"
+    email: xuef@hku.hk
 version: "1.0.0"
-# doi: TODO Zenodo DOI
-# license: TODO e.g. CC-BY-4.0
+date-released: "2026-12-04"
+license: CC-BY-4.0
+repository-code: "https://github.com/HankCSH/ScanRAG-dataset"
+# doi: TODO Mendeley Data DOI (10.17632/xxxxxxxxxx.1)
+keywords:
+  - Building information modeling
+  - Scan-to-BIM
+  - Point cloud
+  - Terrestrial laser scanning
+  - HELIOS++
+  - 3D retrieval
+abstract: >-
+  160 BIM objects in eight classes (beams, columns, doors, windows, chairs,
+  tables, toilets, fire extinguishers; 20 per class) with simulated terrestrial
+  laser scans (HELIOS++), manually annotated similarity (62 match groups), and
+  object-level features, for retrieving BIM objects from scanned point clouds.
 references:
+  - type: article
+    title: "Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations"
+    authors:
+      - family-names: Chen
+        given-names: Sou-Han
+      - family-names: Xue
+        given-names: Fan
+    journal: "Data in Brief"
+    year: 2026
+    # doi: TODO
   - type: article
     title: "ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity"
     authors:
@@ -21,4 +47,5 @@ references:
       - family-names: Xue
         given-names: Fan
     journal: "Automation in Construction"
+    year: 2026
     # doi: TODO
