@@ -8,6 +8,9 @@ This dataset pairs 160 building information modeling (BIM) objects with simulate
 - Research article: S.-H. Chen, F. Xue, *ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity*, Automation in Construction (submitted)
 - Dataset: S.-H. Chen, F. Xue, HKU DataHub, The University of Hong Kong, V1 (2026), https://doi.org/10.25442/hku.35240563; GitHub: https://github.com/HankCSH/ScanRAG-dataset
 
+![Overview of the dataset](docs/thumbnail.png)
+*Overview: for each object, the dataset provides the BIM mesh, a simulated point cloud, semantics and features, and the ground-truth match groups support graded relevance (example: Door_17).*
+
 ![The 160 BIM objects, 20 per class](docs/bim_objects.jpg)
 *The 160 BIM objects: (a) beam (cross-sections), (b) column, (c) door, (d) window, (e) chair, (f) table, (g) toilet, (h) fire extinguisher. Numbers are object IDs.*
 
@@ -42,6 +45,7 @@ Scanner angles are measured clockwise from +Y on a circle of 3.5 m radius. Sourc
 | `ground_truth/match_groups.csv` | Match group of each object (empty: no GT match) |
 | `features/combined.csv` | One row per object: Utonia embedding (2,448), eigenvalue shape descriptor (3), z-elevation features (2) |
 | `features/feature_groups.json` | Columns of each feature group |
+| `docs/` | Figures of this README, including the dataset thumbnail (`thumbnail.png`) |
 | `tls_configuration/` | HELIOS++ scanner and platform files, material file, survey template, scanner positions per class |
 | `code/` | Scripts for scanning simulation, post-processing and feature extraction (see `code/README.md`) |
 | `object_list.csv` | One row per object, the same information as `objects/` |
