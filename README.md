@@ -6,7 +6,7 @@ This dataset pairs 160 building information modeling (BIM) objects with simulate
 
 - Data article: S.-H. Chen, F. Xue, *Dataset for Scan-to-BIM object retrieval: BIM objects, simulated laser scans, and similarity annotations*, Data in Brief (submitted)
 - Research article: S.-H. Chen, F. Xue, *ScanRAG: Automated BIM retrieval and creation from point clouds via hybrid 3D similarity*, Automation in Construction (submitted)
-- Dataset: S.-H. Chen, F. Xue, HKU DataHub, The University of Hong Kong, V1 (2026), https://doi.org/10.25442/hku.35238874; GitHub: https://github.com/HankCSH/ScanRAG-dataset
+- Dataset: S.-H. Chen, F. Xue, HKU DataHub, The University of Hong Kong, V1 (2026), https://doi.org/10.25442/hku.35240563; GitHub: https://github.com/HankCSH/ScanRAG-dataset
 
 ![The 160 BIM objects, 20 per class](docs/bim_objects.jpg)
 *The 160 BIM objects: (a) beam (cross-sections), (b) column, (c) door, (d) window, (e) chair, (f) table, (g) toilet, (h) fire extinguisher. Numbers are object IDs.*
@@ -137,7 +137,7 @@ If you use this dataset, please cite the dataset, the data article and the resea
   publisher = {HKU DataHub, The University of Hong Kong},
   version   = {V1},
   year      = {2026},
-  doi       = {10.25442/hku.35238874}
+  doi       = {10.25442/hku.35240563}
 }
 
 @article{chen2026dib,
